@@ -1,0 +1,99 @@
+{
+ "data": "2026-11-30",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "f1d2a6064d1452074570bbc656d36a20": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2026-11-30T17:30:00Z",
+   "inizio_roma": "2026-11-30 18:30",
+   "casa": "Lecce",
+   "trasferta": "Atalanta BC",
+   "mattino": {
+    "preso_utc": "2026-11-30T10:37:38Z",
+    "preso_roma": "2026-11-30 11:37",
+    "minuti_al_via": 412,
+    "pinnacle_last_update": "2026-11-30T10:37:07Z",
+    "quote": {
+     "1": 4.03,
+     "X": 3.95,
+     "2": 1.9
+    },
+    "p_fair_pct": {
+     "1": 23.96,
+     "X": 24.46,
+     "2": 51.59
+    },
+    "quota_equa": {
+     "1": 4.174,
+     "X": 4.089,
+     "2": 1.939
+    },
+    "margine_pct": 2.76
+   }
+  },
+  "3d57da6bdb20b65145bc2479ee5f2ae7": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2026-11-30T19:45:00Z",
+   "inizio_roma": "2026-11-30 20:45",
+   "casa": "Cagliari",
+   "trasferta": "AC Milan",
+   "mattino": {
+    "preso_utc": "2026-11-30T10:37:38Z",
+    "preso_roma": "2026-11-30 11:37",
+    "minuti_al_via": 547,
+    "pinnacle_last_update": "2026-11-30T10:37:07Z",
+    "quote": {
+     "1": 4.67,
+     "X": 3.85,
+     "2": 1.81
+    },
+    "p_fair_pct": {
+     "1": 20.62,
+     "X": 25.15,
+     "2": 54.23
+    },
+    "quota_equa": {
+     "1": 4.85,
+     "X": 3.976,
+     "2": 1.844
+    },
+    "margine_pct": 2.64
+   }
+  },
+  "b648a7246af1d3a839b0fcd212849a7c": {
+   "competizione": "La Liga",
+   "sport_key": "soccer_spain_la_liga",
+   "inizio_utc": "2026-11-30T20:00:00Z",
+   "inizio_roma": "2026-11-30 21:00",
+   "casa": "Espanyol",
+   "trasferta": "Getafe",
+   "mattino": {
+    "preso_utc": "2026-11-30T10:37:38Z",
+    "preso_roma": "2026-11-30 11:37",
+    "minuti_al_via": 562,
+    "pinnacle_last_update": "2026-11-30T10:37:26Z",
+    "quote": {
+     "1": 2.17,
+     "X": 3.17,
+     "2": 4.02
+    },
+    "p_fair_pct": {
+     "1": 45.17,
+     "X": 30.73,
+     "2": 24.1
+    },
+    "quota_equa": {
+     "1": 2.214,
+     "X": 3.254,
+     "2": 4.15
+    },
+    "margine_pct": 2.5
+   }
+  }
+ },
+ "aggiornato_utc": "2026-11-30T10:37:38Z"
+}
