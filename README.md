@@ -10,6 +10,11 @@ dal framework scommesse, per due usi:
 
 Non cerca pick e non invia notifiche. Nessuna dipendenza esterna.
 
+Dal 02/12/2026 ogni istantanea riporta anche `confronto`: quote h2h di Codere IT
+(`codere_it`, unico book italiano coperto da The Odds API; Sisal non e'
+coperto). Solo confronto per il line shopping, non entra in `p_fair`.
+Fino a 10 book per chiamata costano comunque 1 credito.
+
 ## File prodotti
 
 - `data/giorni/AAAA-MM-GG.json`: un file per giorno (data di inizio partita,

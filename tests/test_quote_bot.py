@@ -80,6 +80,27 @@ class TestCalcoli(unittest.TestCase):
                                "tennis", adesso)
         self.assertEqual(list(tennis["quote"]), ["1", "2"])
 
+    def test_confronto_codere_non_entra_in_p_fair(self):
+        adesso = datetime(2026, 12, 2, 8, 0, tzinfo=timezone.utc)
+        ev = evento("e" * 32, adesso + timedelta(hours=3))
+        senza = qb.istantanea(ev, "calcio", adesso)
+        self.assertEqual(senza["confronto"], {})
+        ev["bookmakers"].append({"key": "codere_it", "markets": [{"key": "h2h", "last_update": "2026-12-02T07:50:00Z", "outcomes": [
+            {"name": "Inter", "price": 1.55}, {"name": "Draw", "price": 4.00}, {"name": "Roma", "price": 5.20}]}]})
+        con = qb.istantanea(ev, "calcio", adesso)
+        self.assertEqual(con["confronto"]["codere_it"]["quote"], {"1": 1.55, "X": 4.0, "2": 5.2})
+        self.assertEqual(con["p_fair_pct"], senza["p_fair_pct"])
+        # esiti incompleti del book di confronto: nessun dato, Pinnacle invariato
+        ev["bookmakers"][1]["markets"][0]["outcomes"].pop()
+        self.assertEqual(qb.istantanea(ev, "calcio", adesso)["confronto"], {})
+
+    def test_richiesta_quote_include_confronto(self):
+        parametri = {}
+        client = qb.ClientOddsApi("finta")
+        client._get = lambda percorso, p: parametri.update(p) or (200, [])
+        client.quote("soccer_italy_serie_a", datetime(2026, 12, 2, tzinfo=timezone.utc), datetime(2026, 12, 3, tzinfo=timezone.utc))
+        self.assertEqual(parametri["bookmakers"], "pinnacle,codere_it")
+
     def test_istantanea_dati_incompleti(self):
         adesso = datetime(2026, 10, 24, 8, 0, tzinfo=timezone.utc)
         senza_x = evento("c" * 32, adesso + timedelta(hours=3), prezzi=(1.5, 2.6))
