@@ -1,0 +1,309 @@
+{
+ "data": "2026-12-02",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "dc10f5ff4125d724e0fbfe7efe6d86aa": {
+   "competizione": "La Liga",
+   "sport_key": "soccer_spain_la_liga",
+   "inizio_utc": "2026-12-02T18:00:00Z",
+   "inizio_roma": "2026-12-02 19:00",
+   "casa": "Real Sociedad",
+   "trasferta": "Real Madrid",
+   "mattino": {
+    "preso_utc": "2026-12-02T11:00:29Z",
+    "preso_roma": "2026-12-02 12:00",
+    "minuti_al_via": 420,
+    "pinnacle_last_update": "2026-12-02T11:00:28Z",
+    "quote": {
+     "1": 6.51,
+     "X": 5.57,
+     "2": 1.43
+    },
+    "p_fair_pct": {
+     "1": 14.43,
+     "X": 17.0,
+     "2": 68.57
+    },
+    "quota_equa": {
+     "1": 6.929,
+     "X": 5.882,
+     "2": 1.458
+    },
+    "margine_pct": 3.24
+   }
+  },
+  "10abd18165c999264777913e42c9f96c": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-02T19:30:00Z",
+   "inizio_roma": "2026-12-02 20:30",
+   "casa": "Manchester City",
+   "trasferta": "Leeds United",
+   "mattino": {
+    "preso_utc": "2026-12-02T11:00:29Z",
+    "preso_roma": "2026-12-02 12:00",
+    "minuti_al_via": 510,
+    "pinnacle_last_update": "2026-12-02T11:00:25Z",
+    "quote": {
+     "1": 1.71,
+     "X": 4.16,
+     "2": 4.85
+    },
+    "p_fair_pct": {
+     "1": 57.25,
+     "X": 23.07,
+     "2": 19.68
+    },
+    "quota_equa": {
+     "1": 1.747,
+     "X": 4.334,
+     "2": 5.081
+    },
+    "margine_pct": 3.14
+   }
+  },
+  "4bd9a6fe4abb6774b3e8700b3dbe8d00": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-02T19:30:00Z",
+   "inizio_roma": "2026-12-02 20:30",
+   "casa": "Hull City",
+   "trasferta": "Nottingham Forest",
+   "mattino": {
+    "preso_utc": "2026-12-02T11:00:29Z",
+    "preso_roma": "2026-12-02 12:00",
+    "minuti_al_via": 510,
+    "pinnacle_last_update": "2026-12-02T11:00:25Z",
+    "quote": {
+     "1": 4.18,
+     "X": 3.54,
+     "2": 1.98
+    },
+    "p_fair_pct": {
+     "1": 23.1,
+     "X": 27.4,
+     "2": 49.5
+    },
+    "quota_equa": {
+     "1": 4.329,
+     "X": 3.65,
+     "2": 2.02
+    },
+    "margine_pct": 2.68
+   }
+  },
+  "836ad618789e171f7357649ce8e62b49": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-02T19:30:00Z",
+   "inizio_roma": "2026-12-02 20:30",
+   "casa": "Chelsea",
+   "trasferta": "Crystal Palace",
+   "mattino": {
+    "preso_utc": "2026-12-02T11:00:29Z",
+    "preso_roma": "2026-12-02 12:00",
+    "minuti_al_via": 510,
+    "pinnacle_last_update": "2026-12-02T11:00:25Z",
+    "quote": {
+     "1": 1.66,
+     "X": 4.38,
+     "2": 5.02
+    },
+    "p_fair_pct": {
+     "1": 59.05,
+     "X": 21.92,
+     "2": 19.03
+    },
+    "quota_equa": {
+     "1": 1.693,
+     "X": 4.563,
+     "2": 5.255
+    },
+    "margine_pct": 2.99
+   }
+  },
+  "9629fcc970336d106d144eaa25cec853": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-02T19:30:00Z",
+   "inizio_roma": "2026-12-02 20:30",
+   "casa": "Liverpool",
+   "trasferta": "Sunderland",
+   "mattino": {
+    "preso_utc": "2026-12-02T11:00:29Z",
+    "preso_roma": "2026-12-02 12:00",
+    "minuti_al_via": 510,
+    "pinnacle_last_update": "2026-12-02T11:00:25Z",
+    "quote": {
+     "1": 1.31,
+     "X": 5.78,
+     "2": 10.38
+    },
+    "p_fair_pct": {
+     "1": 74.91,
+     "X": 16.34,
+     "2": 8.75
+    },
+    "quota_equa": {
+     "1": 1.335,
+     "X": 6.119,
+     "2": 11.429
+    },
+    "margine_pct": 3.27
+   }
+  },
+  "0c405290d0f977236962e55ba90c2c04": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-02T20:15:00Z",
+   "inizio_roma": "2026-12-02 21:15",
+   "casa": "Newcastle United",
+   "trasferta": "Manchester United",
+   "mattino": {
+    "preso_utc": "2026-12-02T11:00:29Z",
+    "preso_roma": "2026-12-02 12:00",
+    "minuti_al_via": 555,
+    "pinnacle_last_update": "2026-12-02T11:00:25Z",
+    "quote": {
+     "1": 2.49,
+     "X": 3.72,
+     "2": 2.82
+    },
+    "p_fair_pct": {
+     "1": 39.29,
+     "X": 26.09,
+     "2": 34.62
+    },
+    "quota_equa": {
+     "1": 2.545,
+     "X": 3.832,
+     "2": 2.889
+    },
+    "margine_pct": 2.5
+   }
+  },
+  "2198fb9aab762e9e1c8c6af4113a1d31": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-02T20:15:00Z",
+   "inizio_roma": "2026-12-02 21:15",
+   "casa": "Aston Villa",
+   "trasferta": "Everton",
+   "mattino": {
+    "preso_utc": "2026-12-02T11:00:29Z",
+    "preso_roma": "2026-12-02 12:00",
+    "minuti_al_via": 555,
+    "pinnacle_last_update": "2026-12-02T11:00:25Z",
+    "quote": {
+     "1": 1.98,
+     "X": 3.71,
+     "2": 3.99
+    },
+    "p_fair_pct": {
+     "1": 49.56,
+     "X": 26.16,
+     "2": 24.28
+    },
+    "quota_equa": {
+     "1": 2.018,
+     "X": 3.823,
+     "2": 4.119
+    },
+    "margine_pct": 2.52
+   }
+  },
+  "28546d4aefd5efb320c2d2ceee11b66d": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-02T20:15:00Z",
+   "inizio_roma": "2026-12-02 21:15",
+   "casa": "Bournemouth",
+   "trasferta": "Brighton and Hove Albion",
+   "mattino": {
+    "preso_utc": "2026-12-02T11:00:29Z",
+    "preso_roma": "2026-12-02 12:00",
+    "minuti_al_via": 555,
+    "pinnacle_last_update": "2026-12-02T11:00:25Z",
+    "quote": {
+     "1": 2.21,
+     "X": 3.58,
+     "2": 3.41
+    },
+    "p_fair_pct": {
+     "1": 44.34,
+     "X": 27.14,
+     "2": 28.52
+    },
+    "quota_equa": {
+     "1": 2.255,
+     "X": 3.685,
+     "2": 3.506
+    },
+    "margine_pct": 2.51
+   }
+  },
+  "5f5235df01a384e23ff224101ff175e1": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-02T20:15:00Z",
+   "inizio_roma": "2026-12-02 21:15",
+   "casa": "Brentford",
+   "trasferta": "Arsenal",
+   "mattino": {
+    "preso_utc": "2026-12-02T11:00:29Z",
+    "preso_roma": "2026-12-02 12:00",
+    "minuti_al_via": 555,
+    "pinnacle_last_update": "2026-12-02T11:00:25Z",
+    "quote": {
+     "1": 3.94,
+     "X": 3.66,
+     "2": 2.0
+    },
+    "p_fair_pct": {
+     "1": 24.54,
+     "X": 26.47,
+     "2": 48.99
+    },
+    "quota_equa": {
+     "1": 4.075,
+     "X": 3.778,
+     "2": 2.041
+    },
+    "margine_pct": 2.7
+   }
+  },
+  "b8a455b28ca30fd95640228161c7c5c5": {
+   "competizione": "La Liga",
+   "sport_key": "soccer_spain_la_liga",
+   "inizio_utc": "2026-12-02T20:30:00Z",
+   "inizio_roma": "2026-12-02 21:30",
+   "casa": "Barcelona",
+   "trasferta": "Atlético Madrid",
+   "mattino": {
+    "preso_utc": "2026-12-02T11:00:29Z",
+    "preso_roma": "2026-12-02 12:00",
+    "minuti_al_via": 570,
+    "pinnacle_last_update": "2026-12-02T11:00:28Z",
+    "quote": {
+     "1": 1.4,
+     "X": 5.71,
+     "2": 6.97
+    },
+    "p_fair_pct": {
+     "1": 70.03,
+     "X": 16.55,
+     "2": 13.41
+    },
+    "quota_equa": {
+     "1": 1.428,
+     "X": 6.042,
+     "2": 7.454
+    },
+    "margine_pct": 3.29
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-02T11:00:29Z"
+}

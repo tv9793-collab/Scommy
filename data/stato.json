@@ -1,10 +1,11 @@
 {
- "crediti_letti_utc": "2026-12-01T12:16:24Z",
- "crediti_residui": 499,
- "crediti_usati_mese": 1,
- "mattino_fatto": "2026-12-01",
+ "crediti_letti_utc": "2026-12-02T11:00:29Z",
+ "crediti_residui": 497,
+ "crediti_usati_mese": 3,
+ "mattino_fatto": "2026-12-02",
  "ultime_note": [
-  "2026-12-01T12:16:24Z mattino soccer_epl: 1 eventi"
+  "2026-12-02T11:00:29Z mattino soccer_epl: 8 eventi",
+  "2026-12-02T11:00:29Z mattino soccer_spain_la_liga: 2 eventi"
  ],
- "ultimo_run_utc": "2026-12-01T12:00:00Z"
+ "ultimo_run_utc": "2026-12-02T11:00:00Z"
 }
