@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-03",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "0c1ccc010b185ada698661a21316696c": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-03T20:00:00Z",
+   "inizio_roma": "2026-12-03 21:00",
+   "casa": "Tottenham Hotspur",
+   "trasferta": "Fulham",
+   "mattino": {
+    "preso_utc": "2026-12-03T13:16:13Z",
+    "preso_roma": "2026-12-03 14:16",
+    "minuti_al_via": 404,
+    "pinnacle_last_update": "2026-12-03T13:16:12Z",
+    "quote": {
+     "1": 1.83,
+     "X": 3.76,
+     "2": 4.61
+    },
+    "p_fair_pct": {
+     "1": 53.52,
+     "X": 25.67,
+     "2": 20.81
+    },
+    "quota_equa": {
+     "1": 1.868,
+     "X": 3.895,
+     "2": 4.806
+    },
+    "margine_pct": 2.93
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-03T13:16:13Z"
+}
