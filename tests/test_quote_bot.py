@@ -287,3 +287,22 @@ class TestLimiteFrequenza(unittest.TestCase):
             adesso = datetime(2026, 11, 18, 10, 0, tzinfo=timezone.utc)
             esito = qb.esegui(client, Path(cartella), adesso, competizioni={"soccer_italy_serie_a": qb.COMPETIZIONI["soccer_italy_serie_a"]})
             self.assertTrue(any("HTTP 429" in r for r in esito["log"]))
+
+
+class ConfrontoRifiutato(unittest.TestCase):
+    def test_fallback_solo_pinnacle_su_422(self):
+        richieste = []
+        client = qb.ClientOddsApi("finta")
+
+        def finto(percorso, parametri):
+            richieste.append(parametri["bookmakers"])
+            if "codere_it" in parametri["bookmakers"]:
+                return 422, {"error_code": "INVALID_BOOKMAKERS"}
+            return 200, []
+
+        client._get = finto
+        da, a = datetime(2026, 12, 4, tzinfo=timezone.utc), datetime(2026, 12, 5, tzinfo=timezone.utc)
+        self.assertEqual(client.quote("soccer_epl", da, a), (200, []))
+        client.quote("soccer_epl", da, a)
+        self.assertEqual(richieste, ["pinnacle,codere_it", "pinnacle", "pinnacle"])
+        self.assertIn("confronto spento", client.nota_confronto)

@@ -143,6 +143,8 @@ class ClientOddsApi:
         self.crediti_residui: int | None = None
         self.crediti_usati: int | None = None
         self.tentativi_429 = 0
+        self.confronto_attivo = True
+        self.nota_confronto: str | None = None
         self._dormi = dormi or time.sleep
         self._orologio = orologio or time.monotonic
         self._ultima_chiamata: float | None = None
@@ -204,18 +206,33 @@ class ClientOddsApi:
         )
 
     def quote(self, sport_key: str, da: datetime, a: datetime) -> tuple[int, object]:
-        """Quote Pinnacle h2h (1 credito)."""
-        return self._get(
-            f"/sports/{sport_key}/odds",
-            {
-                "bookmakers": ",".join((BOOKMAKER,) + BOOKMAKER_CONFRONTO),
-                "markets": MERCATO,
-                "oddsFormat": "decimal",
-                "dateFormat": "iso",
-                "commenceTimeFrom": iso(da),
-                "commenceTimeTo": iso(a),
-            },
-        )
+        """Quote Pinnacle h2h (1 credito), piu' i book di confronto se accettati.
+
+        Se l'API rifiuta la richiesta con i book di confronto (400/422, es. chiave
+        non valida), si ripete con solo Pinnacle e il confronto resta spento per le
+        chiamate successive: le quote Pinnacle e le chiusure non devono mai
+        dipendere dal confronto.
+        """
+        def chiama(libri: tuple[str, ...]) -> tuple[int, object]:
+            return self._get(
+                f"/sports/{sport_key}/odds",
+                {
+                    "bookmakers": ",".join(libri),
+                    "markets": MERCATO,
+                    "oddsFormat": "decimal",
+                    "dateFormat": "iso",
+                    "commenceTimeFrom": iso(da),
+                    "commenceTimeTo": iso(a),
+                },
+            )
+
+        if self.confronto_attivo and BOOKMAKER_CONFRONTO:
+            stato_http, corpo = chiama((BOOKMAKER,) + BOOKMAKER_CONFRONTO)
+            if stato_http not in (400, 422):
+                return stato_http, corpo
+            self.confronto_attivo = False
+            self.nota_confronto = f"confronto spento: HTTP {stato_http} {corpo.get('error_code') if isinstance(corpo, dict) else ''}".strip()
+        return chiama((BOOKMAKER,))
 
 
 # ---------------------------------------------------------------------------
