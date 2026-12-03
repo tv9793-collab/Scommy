@@ -32,8 +32,40 @@
      "2": 4.806
     },
     "margine_pct": 2.93
+   },
+   "manuale": {
+    "preso_utc": "2026-12-03T19:15:41Z",
+    "preso_roma": "2026-12-03 20:15",
+    "minuti_al_via": 44,
+    "pinnacle_last_update": "2026-12-03T19:15:25Z",
+    "quote": {
+     "1": 1.94,
+     "X": 3.53,
+     "2": 4.39
+    },
+    "p_fair_pct": {
+     "1": 50.55,
+     "X": 27.48,
+     "2": 21.97
+    },
+    "quota_equa": {
+     "1": 1.978,
+     "X": 3.639,
+     "2": 4.552
+    },
+    "margine_pct": 2.65,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.88,
+       "X": 3.5,
+       "2": 4.1
+      },
+      "last_update": "2026-12-03T19:15:16Z"
+     }
+    }
    }
   }
  },
- "aggiornato_utc": "2026-12-03T13:16:13Z"
+ "aggiornato_utc": "2026-12-03T19:15:41Z"
 }
