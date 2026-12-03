@@ -47,6 +47,11 @@ from zoneinfo import ZoneInfo
 API_BASE = "https://api.the-odds-api.com/v4"
 ROMA = ZoneInfo("Europe/Rome")
 BOOKMAKER = "pinnacle"
+# Book italiani/ADM letti solo come confronto (mai per p_fair). Fino a 10 book in
+# totale costano 1 credito per chiamata (documentazione The Odds API v4:
+# "every group of 10 bookmakers is the equivalent of 1 region"). The Odds API
+# non copre Sisal: l'unico book italiano elencato e' Codere IT.
+BOOKMAKER_CONFRONTO = ("codere_it",)
 MERCATO = "h2h"
 
 ORA_MATTINO = 7               # ora di Roma da cui parte l'istantanea del mattino
@@ -138,6 +143,8 @@ class ClientOddsApi:
         self.crediti_residui: int | None = None
         self.crediti_usati: int | None = None
         self.tentativi_429 = 0
+        self.confronto_attivo = True
+        self.nota_confronto: str | None = None
         self._dormi = dormi or time.sleep
         self._orologio = orologio or time.monotonic
         self._ultima_chiamata: float | None = None
@@ -199,18 +206,33 @@ class ClientOddsApi:
         )
 
     def quote(self, sport_key: str, da: datetime, a: datetime) -> tuple[int, object]:
-        """Quote Pinnacle h2h (1 credito)."""
-        return self._get(
-            f"/sports/{sport_key}/odds",
-            {
-                "bookmakers": BOOKMAKER,
-                "markets": MERCATO,
-                "oddsFormat": "decimal",
-                "dateFormat": "iso",
-                "commenceTimeFrom": iso(da),
-                "commenceTimeTo": iso(a),
-            },
-        )
+        """Quote Pinnacle h2h (1 credito), piu' i book di confronto se accettati.
+
+        Se l'API rifiuta la richiesta con i book di confronto (400/422, es. chiave
+        non valida), si ripete con solo Pinnacle e il confronto resta spento per le
+        chiamate successive: le quote Pinnacle e le chiusure non devono mai
+        dipendere dal confronto.
+        """
+        def chiama(libri: tuple[str, ...]) -> tuple[int, object]:
+            return self._get(
+                f"/sports/{sport_key}/odds",
+                {
+                    "bookmakers": ",".join(libri),
+                    "markets": MERCATO,
+                    "oddsFormat": "decimal",
+                    "dateFormat": "iso",
+                    "commenceTimeFrom": iso(da),
+                    "commenceTimeTo": iso(a),
+                },
+            )
+
+        if self.confronto_attivo and BOOKMAKER_CONFRONTO:
+            stato_http, corpo = chiama((BOOKMAKER,) + BOOKMAKER_CONFRONTO)
+            if stato_http not in (400, 422):
+                return stato_http, corpo
+            self.confronto_attivo = False
+            self.nota_confronto = f"confronto spento: HTTP {stato_http} {corpo.get('error_code') if isinstance(corpo, dict) else ''}".strip()
+        return chiama((BOOKMAKER,))
 
 
 # ---------------------------------------------------------------------------
@@ -270,6 +292,47 @@ def devig(quote: dict[str, float]) -> tuple[dict[str, float], float]:
     return p_fair, (somma - 1.0) * 100.0
 
 
+def _segni_book(evento: dict, chiave_book: str, gruppo: str) -> tuple[dict[str, float], str | None] | None:
+    """Quote h2h di un book come {segno: quota}; None se mancano esiti o nomi sconosciuti."""
+    casa, trasferta = evento.get("home_team"), evento.get("away_team")
+    for book in evento.get("bookmakers", []):
+        if book.get("key") != chiave_book:
+            continue
+        for mercato in book.get("markets", []):
+            if mercato.get("key") != MERCATO:
+                continue
+            segni: dict[str, float] = {}
+            for esito in mercato.get("outcomes", []):
+                nome, prezzo = esito.get("name"), float(esito.get("price"))
+                if nome == casa:
+                    segni["1"] = prezzo
+                elif nome == trasferta:
+                    segni["2"] = prezzo
+                elif nome == "Draw":
+                    segni["X"] = prezzo
+                else:
+                    return None
+            attesi = {"1", "X", "2"} if gruppo == "calcio" else {"1", "2"}
+            if set(segni) != attesi:
+                return None
+            return segni, (mercato.get("last_update") or book.get("last_update"))
+    return None
+
+
+def confronto_book(evento: dict, gruppo: str) -> dict:
+    """Quote dei book di confronto (solo lettura, non entrano in p_fair)."""
+    risultato = {}
+    for chiave in BOOKMAKER_CONFRONTO:
+        letto = _segni_book(evento, chiave, gruppo)
+        if letto:
+            segni, aggiornato = letto
+            risultato[chiave] = {
+                "quote": {s: round(segni[s], 3) for s in sorted(segni, key="1X2".index)},
+                "last_update": aggiornato,
+            }
+    return risultato
+
+
 def istantanea(evento: dict, gruppo: str, adesso: datetime) -> dict | None:
     """Estrae le quote Pinnacle h2h di un evento e calcola p_fair.
 
@@ -309,6 +372,7 @@ def istantanea(evento: dict, gruppo: str, adesso: datetime) -> dict | None:
                 "p_fair_pct": {s: round(p_fair[s] * 100, 2) for s in sorted(p_fair, key="1X2".index)},
                 "quota_equa": {s: round(1.0 / p_fair[s], 3) for s in sorted(p_fair, key="1X2".index)},
                 "margine_pct": round(margine, 2),
+                "confronto": confronto_book(evento, gruppo),
             }
     return None
 
