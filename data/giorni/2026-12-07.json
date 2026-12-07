@@ -1,0 +1,129 @@
+{
+ "data": "2026-12-07",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "b179b898dfd55412a2e75dfe42752adc": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2026-12-07T17:30:00Z",
+   "inizio_roma": "2026-12-07 18:30",
+   "casa": "Venezia",
+   "trasferta": "Sassuolo",
+   "mattino": {
+    "preso_utc": "2026-12-07T12:10:38Z",
+    "preso_roma": "2026-12-07 13:10",
+    "minuti_al_via": 319,
+    "pinnacle_last_update": "2026-12-07T12:10:39Z",
+    "quote": {
+     "1": 2.37,
+     "X": 3.34,
+     "2": 3.24
+    },
+    "p_fair_pct": {
+     "1": 41.14,
+     "X": 28.97,
+     "2": 29.89
+    },
+    "quota_equa": {
+     "1": 2.431,
+     "X": 3.451,
+     "2": 3.346
+    },
+    "margine_pct": 3.0,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.25,
+       "X": 3.3,
+       "2": 3.2
+      },
+      "last_update": "2026-12-07T12:09:57Z"
+     }
+    }
+   }
+  },
+  "e14f8c52d44db0f33abb0c108145fb09": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2026-12-07T19:45:00Z",
+   "inizio_roma": "2026-12-07 20:45",
+   "casa": "Fiorentina",
+   "trasferta": "Cagliari",
+   "mattino": {
+    "preso_utc": "2026-12-07T12:10:38Z",
+    "preso_roma": "2026-12-07 13:10",
+    "minuti_al_via": 454,
+    "pinnacle_last_update": "2026-12-07T12:10:39Z",
+    "quote": {
+     "1": 1.76,
+     "X": 3.93,
+     "2": 4.7
+    },
+    "p_fair_pct": {
+     "1": 55.44,
+     "X": 24.34,
+     "2": 20.21
+    },
+    "quota_equa": {
+     "1": 1.804,
+     "X": 4.108,
+     "2": 4.947
+    },
+    "margine_pct": 3.54,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.74,
+       "X": 3.8,
+       "2": 4.5
+      },
+      "last_update": "2026-12-07T12:09:57Z"
+     }
+    }
+   }
+  },
+  "dce7c3c907eb304c1884dc9f87ecda2f": {
+   "competizione": "La Liga",
+   "sport_key": "soccer_spain_la_liga",
+   "inizio_utc": "2026-12-07T20:00:00Z",
+   "inizio_roma": "2026-12-07 21:00",
+   "casa": "Sevilla",
+   "trasferta": "Málaga",
+   "mattino": {
+    "preso_utc": "2026-12-07T12:10:38Z",
+    "preso_roma": "2026-12-07 13:10",
+    "minuti_al_via": 469,
+    "pinnacle_last_update": "2026-12-07T12:10:29Z",
+    "quote": {
+     "1": 1.47,
+     "X": 4.59,
+     "2": 7.31
+    },
+    "p_fair_pct": {
+     "1": 66.57,
+     "X": 20.73,
+     "2": 12.7
+    },
+    "quota_equa": {
+     "1": 1.502,
+     "X": 4.825,
+     "2": 7.875
+    },
+    "margine_pct": 3.49,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.44,
+       "X": 4.5,
+       "2": 7.0
+      },
+      "last_update": "2026-12-07T12:10:02Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-07T12:10:38Z"
+}
