@@ -1,0 +1,1256 @@
+{
+ "data": "2026-12-10",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "0a39ca511dc2a00eddcfdbdef9235655": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "Hapoel Be'er Sheva",
+   "trasferta": "Juventus",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 10.79,
+     "X": 6.85,
+     "2": 1.25
+    },
+    "p_fair_pct": {
+     "1": 8.23,
+     "X": 13.49,
+     "2": 78.28
+    },
+    "quota_equa": {
+     "1": 12.154,
+     "X": 7.412,
+     "2": 1.277
+    },
+    "margine_pct": 3.87,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 10.0,
+       "X": 6.0,
+       "2": 1.26
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "161d35ff6d6df7a6b38137769b10291a": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "Trabzonspor",
+   "trasferta": "FK Jablonec",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 1.42,
+     "X": 5.3,
+     "2": 6.75
+    },
+    "p_fair_pct": {
+     "1": 68.7,
+     "X": 17.66,
+     "2": 13.65
+    },
+    "quota_equa": {
+     "1": 1.456,
+     "X": 5.664,
+     "2": 7.326
+    },
+    "margine_pct": 4.11,
+    "confronto": {}
+   }
+  },
+  "23d7ab98be2847a627ca6657665ce228": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "Riga FC",
+   "trasferta": "Atalanta BC",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 6.56,
+     "X": 4.63,
+     "2": 1.49
+    },
+    "p_fair_pct": {
+     "1": 14.12,
+     "X": 20.4,
+     "2": 65.48
+    },
+    "quota_equa": {
+     "1": 7.084,
+     "X": 4.901,
+     "2": 1.527
+    },
+    "margine_pct": 3.96,
+    "confronto": {}
+   }
+  },
+  "29b7977e60b22e9a6f53559a55d5c4e9": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "AZ Alkmaar",
+   "trasferta": "SK Sturm Graz",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 1.46,
+     "X": 5.15,
+     "2": 6.36
+    },
+    "p_fair_pct": {
+     "1": 66.98,
+     "X": 18.34,
+     "2": 14.68
+    },
+    "quota_equa": {
+     "1": 1.493,
+     "X": 5.453,
+     "2": 6.811
+    },
+    "margine_pct": 3.63,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.46,
+       "X": 4.7,
+       "2": 6.0
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "2e5ea90c709ce99730ba75eede871274": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "Marseille",
+   "trasferta": "Celta Vigo",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 2.35,
+     "X": 3.49,
+     "2": 3.14
+    },
+    "p_fair_pct": {
+     "1": 41.47,
+     "X": 27.68,
+     "2": 30.85
+    },
+    "quota_equa": {
+     "1": 2.411,
+     "X": 3.613,
+     "2": 3.242
+    },
+    "margine_pct": 3.05,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.27,
+       "X": 3.45,
+       "2": 3.0
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "4458dae1c0484d55d68e30a7c4a3ab2e": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "FC Copenhagen",
+   "trasferta": "FC Lugano",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 1.79,
+     "X": 3.88,
+     "2": 4.49
+    },
+    "p_fair_pct": {
+     "1": 54.36,
+     "X": 24.55,
+     "2": 21.09
+    },
+    "quota_equa": {
+     "1": 1.84,
+     "X": 4.073,
+     "2": 4.742
+    },
+    "margine_pct": 3.91,
+    "confronto": {}
+   }
+  },
+  "5b40390c4ab04aac6ef0c8d56c7ea3e8": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "KuPS Kuopio",
+   "trasferta": "PFC CSKA Sofia",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 4.3,
+     "X": 3.8,
+     "2": 1.84
+    },
+    "p_fair_pct": {
+     "1": 22.06,
+     "X": 25.09,
+     "2": 52.85
+    },
+    "quota_equa": {
+     "1": 4.533,
+     "X": 3.986,
+     "2": 1.892
+    },
+    "margine_pct": 3.92,
+    "confronto": {}
+   }
+  },
+  "62756acb4634f1b47e135cca1ca7f96e": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "Anderlecht",
+   "trasferta": "TSG Hoffenheim",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 2.6,
+     "X": 3.8,
+     "2": 2.62
+    },
+    "p_fair_pct": {
+     "1": 37.45,
+     "X": 25.39,
+     "2": 37.16
+    },
+    "quota_equa": {
+     "1": 2.67,
+     "X": 3.938,
+     "2": 2.691
+    },
+    "margine_pct": 2.95,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.5,
+       "X": 3.6,
+       "2": 2.6
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "7a3ee787c3b9e721e3198a75f1c73f6c": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "Jagiellonia Białystok",
+   "trasferta": "Crystal Palace",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 4.94,
+     "X": 4.29,
+     "2": 1.67
+    },
+    "p_fair_pct": {
+     "1": 19.22,
+     "X": 22.26,
+     "2": 58.52
+    },
+    "quota_equa": {
+     "1": 5.203,
+     "X": 4.493,
+     "2": 1.709
+    },
+    "margine_pct": 3.43,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 4.8,
+       "X": 3.9,
+       "2": 1.68
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "8db8757f07e81f9737b3023f4f23a6c7": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "Rennes",
+   "trasferta": "Dinamo Zagreb",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 1.79,
+     "X": 4.23,
+     "2": 4.2
+    },
+    "p_fair_pct": {
+     "1": 54.59,
+     "X": 22.62,
+     "2": 22.79
+    },
+    "quota_equa": {
+     "1": 1.832,
+     "X": 4.42,
+     "2": 4.388
+    },
+    "margine_pct": 3.32,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.75,
+       "X": 3.95,
+       "2": 4.2
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "9ed3808ef7c272c73b32dd262d26ce22": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "FC Iberia 1999",
+   "trasferta": "Red Star Belgrade",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 8.37,
+     "X": 5.28,
+     "2": 1.36
+    },
+    "p_fair_pct": {
+     "1": 10.73,
+     "X": 17.63,
+     "2": 71.64
+    },
+    "quota_equa": {
+     "1": 9.319,
+     "X": 5.672,
+     "2": 1.396
+    },
+    "margine_pct": 4.42,
+    "confronto": {}
+   }
+  },
+  "b6223a8630a2bb549b8b0b92db3a673d": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "Omonoia FC",
+   "trasferta": "Celtic",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 3.14,
+     "X": 3.77,
+     "2": 2.24
+    },
+    "p_fair_pct": {
+     "1": 30.86,
+     "X": 25.58,
+     "2": 43.56
+    },
+    "quota_equa": {
+     "1": 3.24,
+     "X": 3.91,
+     "2": 2.296
+    },
+    "margine_pct": 3.02,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 3.05,
+       "X": 3.65,
+       "2": 2.18
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "b7d81ec1a9b52d428c59941a59e294de": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "SK Brann",
+   "trasferta": "SC Braga",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 4.42,
+     "X": 4.27,
+     "2": 1.72
+    },
+    "p_fair_pct": {
+     "1": 21.35,
+     "X": 22.14,
+     "2": 56.51
+    },
+    "quota_equa": {
+     "1": 4.683,
+     "X": 4.517,
+     "2": 1.77
+    },
+    "margine_pct": 4.18,
+    "confronto": {}
+   }
+  },
+  "d53edd76832cb10e01dc73412241d3f4": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "NK Celje",
+   "trasferta": "Olympiakos Piraeus",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 6.4,
+     "X": 4.49,
+     "2": 1.53
+    },
+    "p_fair_pct": {
+     "1": 14.69,
+     "X": 21.28,
+     "2": 64.03
+    },
+    "quota_equa": {
+     "1": 6.806,
+     "X": 4.699,
+     "2": 1.562
+    },
+    "margine_pct": 3.26,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 5.8,
+       "X": 4.5,
+       "2": 1.5
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "d7f2662c36686eba478012abd04ebb5d": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "Lincoln Red Imps FC",
+   "trasferta": "FC Midtjylland",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 9.72,
+     "X": 5.92,
+     "2": 1.29
+    },
+    "p_fair_pct": {
+     "1": 9.02,
+     "X": 15.52,
+     "2": 75.46
+    },
+    "quota_equa": {
+     "1": 11.091,
+     "X": 6.443,
+     "2": 1.325
+    },
+    "margine_pct": 4.7,
+    "confronto": {}
+   }
+  },
+  "e318db33dadbd04eb494dc55eb3b9765": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "Getafe",
+   "trasferta": "Inter Club d'Escaldes",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 1.19,
+     "X": 7.37,
+     "2": 14.46
+    },
+    "p_fair_pct": {
+     "1": 81.98,
+     "X": 12.27,
+     "2": 5.74
+    },
+    "quota_equa": {
+     "1": 1.22,
+     "X": 8.147,
+     "2": 17.419
+    },
+    "margine_pct": 4.52,
+    "confronto": {}
+   }
+  },
+  "edbdd61fe8779811320eb3fccbaa7c04": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "FC Ararat-Armenia",
+   "trasferta": "NEC Nijmegen",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 5.94,
+     "X": 5.09,
+     "2": 1.49
+    },
+    "p_fair_pct": {
+     "1": 15.79,
+     "X": 18.58,
+     "2": 65.63
+    },
+    "quota_equa": {
+     "1": 6.332,
+     "X": 5.383,
+     "2": 1.524
+    },
+    "margine_pct": 3.6,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 5.8,
+       "X": 4.7,
+       "2": 1.48
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "ff290d105ac20027e8c132d11dda88b3": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T17:45:00Z",
+   "inizio_roma": "2026-12-10 18:45",
+   "casa": "SC Freiburg",
+   "trasferta": "Panathinaikos FC",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 105,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 1.66,
+     "X": 4.22,
+     "2": 4.96
+    },
+    "p_fair_pct": {
+     "1": 58.62,
+     "X": 22.44,
+     "2": 18.94
+    },
+    "quota_equa": {
+     "1": 1.706,
+     "X": 4.456,
+     "2": 5.279
+    },
+    "margine_pct": 4.1,
+    "confronto": {}
+   }
+  },
+  "01a9f8664d7b121d0754ff42b160d224": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Hearts",
+   "trasferta": "FK Borac Banja Luka",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 1.55,
+     "X": 4.46,
+     "2": 5.82
+    },
+    "p_fair_pct": {
+     "1": 62.84,
+     "X": 21.17,
+     "2": 15.99
+    },
+    "quota_equa": {
+     "1": 1.591,
+     "X": 4.724,
+     "2": 6.255
+    },
+    "margine_pct": 4.12,
+    "confronto": {}
+   }
+  },
+  "125a811d4892638eccd0ef01051664c9": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Bayer Leverkusen",
+   "trasferta": "Besiktas JK",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 1.41,
+     "X": 5.56,
+     "2": 6.73
+    },
+    "p_fair_pct": {
+     "1": 69.33,
+     "X": 16.88,
+     "2": 13.79
+    },
+    "quota_equa": {
+     "1": 1.442,
+     "X": 5.924,
+     "2": 7.253
+    },
+    "margine_pct": 3.77,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.41,
+       "X": 5.2,
+       "2": 6.2
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "1d860010d70f018a5ea87b50f00d44de": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Benfica",
+   "trasferta": "OFI Crete",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 1.11,
+     "X": 11.24,
+     "2": 21.7
+    },
+    "p_fair_pct": {
+     "1": 88.4,
+     "X": 7.9,
+     "2": 3.7
+    },
+    "quota_equa": {
+     "1": 1.131,
+     "X": 12.656,
+     "2": 27.052
+    },
+    "margine_pct": 3.6,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.1,
+       "X": 9.8,
+       "2": 22.0
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "41c7087b2fc732932a7f4fb1fbe9c949": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Lyon",
+   "trasferta": "Union Saint-Gilloise",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 2.42,
+     "X": 3.52,
+     "2": 3.0
+    },
+    "p_fair_pct": {
+     "1": 40.25,
+     "X": 27.43,
+     "2": 32.32
+    },
+    "quota_equa": {
+     "1": 2.485,
+     "X": 3.645,
+     "2": 3.094
+    },
+    "margine_pct": 3.06,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.37,
+       "X": 3.35,
+       "2": 2.95
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "4251855bfa310239e70cc7bfd980448e": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Brighton and Hove Albion",
+   "trasferta": "AS Monaco",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 1.54,
+     "X": 4.22,
+     "2": 6.51
+    },
+    "p_fair_pct": {
+     "1": 63.31,
+     "X": 22.47,
+     "2": 14.22
+    },
+    "quota_equa": {
+     "1": 1.58,
+     "X": 4.451,
+     "2": 7.031
+    },
+    "margine_pct": 3.99,
+    "confronto": {}
+   }
+  },
+  "487f146cdc481d4c4c0c0673d4d419a1": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Mjällby AIF",
+   "trasferta": "Pafos FC",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 2.38,
+     "X": 3.44,
+     "2": 3.08
+    },
+    "p_fair_pct": {
+     "1": 40.77,
+     "X": 27.93,
+     "2": 31.3
+    },
+    "quota_equa": {
+     "1": 2.453,
+     "X": 3.58,
+     "2": 3.195
+    },
+    "margine_pct": 3.55,
+    "confronto": {}
+   }
+  },
+  "53c0f3973337086defe6726f48f1cd98": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "AGF Aarhus",
+   "trasferta": "FC Twente Enschede",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 3.18,
+     "X": 3.42,
+     "2": 2.33
+    },
+    "p_fair_pct": {
+     "1": 30.27,
+     "X": 28.09,
+     "2": 41.64
+    },
+    "quota_equa": {
+     "1": 3.303,
+     "X": 3.561,
+     "2": 2.401
+    },
+    "margine_pct": 3.6,
+    "confronto": {}
+   }
+  },
+  "53e8fe5cddc0274fa5b093aa1c31b239": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "AC Milan",
+   "trasferta": "Sunderland",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 1.88,
+     "X": 3.64,
+     "2": 4.45
+    },
+    "p_fair_pct": {
+     "1": 52.0,
+     "X": 26.48,
+     "2": 21.52
+    },
+    "quota_equa": {
+     "1": 1.923,
+     "X": 3.776,
+     "2": 4.647
+    },
+    "margine_pct": 3.14,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.83,
+       "X": 3.55,
+       "2": 4.3
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "6c9201a6b009c1ef18018ccbaf9c8e58": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Lech Poznań",
+   "trasferta": "Ferencváros TC",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 2.87,
+     "X": 3.63,
+     "2": 2.46
+    },
+    "p_fair_pct": {
+     "1": 33.83,
+     "X": 26.59,
+     "2": 39.59
+    },
+    "quota_equa": {
+     "1": 2.956,
+     "X": 3.761,
+     "2": 2.526
+    },
+    "margine_pct": 3.04,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.85,
+       "X": 3.4,
+       "2": 2.4
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "6e75fd0183488ce2a880e4f6d750f38a": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "PFC Levski Sofia",
+   "trasferta": "Lillestrom",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 1.78,
+     "X": 3.82,
+     "2": 4.79
+    },
+    "p_fair_pct": {
+     "1": 54.93,
+     "X": 25.16,
+     "2": 19.91
+    },
+    "quota_equa": {
+     "1": 1.821,
+     "X": 3.974,
+     "2": 5.023
+    },
+    "margine_pct": 3.23,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.78,
+       "X": 3.55,
+       "2": 4.6
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "916533f9980236a56456f6d2c6fe7b83": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Hajduk Split",
+   "trasferta": "FC Nordsjaelland",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 2.55,
+     "X": 3.47,
+     "2": 2.81
+    },
+    "p_fair_pct": {
+     "1": 37.97,
+     "X": 27.66,
+     "2": 34.37
+    },
+    "quota_equa": {
+     "1": 2.634,
+     "X": 3.615,
+     "2": 2.909
+    },
+    "margine_pct": 3.62,
+    "confronto": {}
+   }
+  },
+  "a2614561a38a29c8859dcae8f942833f": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Sint Truiden",
+   "trasferta": "Ajax",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 3.26,
+     "X": 3.77,
+     "2": 2.15
+    },
+    "p_fair_pct": {
+     "1": 29.47,
+     "X": 25.36,
+     "2": 45.17
+    },
+    "quota_equa": {
+     "1": 3.393,
+     "X": 3.943,
+     "2": 2.214
+    },
+    "margine_pct": 3.71,
+    "confronto": {}
+   }
+  },
+  "ab3c975c1f43f7ba6b479dc06b2d2394": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Salzburg",
+   "trasferta": "Sparta Prague",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 1.96,
+     "X": 4.1,
+     "2": 3.59
+    },
+    "p_fair_pct": {
+     "1": 49.8,
+     "X": 23.38,
+     "2": 26.82
+    },
+    "quota_equa": {
+     "1": 2.008,
+     "X": 4.277,
+     "2": 3.729
+    },
+    "margine_pct": 3.27,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.0,
+       "X": 3.85,
+       "2": 3.35
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "c636bad74fdae8e9249d04dff17986f7": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "KF Egnatia",
+   "trasferta": "FK Kauno Žalgiris",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 1.7,
+     "X": 3.94,
+     "2": 5.07
+    },
+    "p_fair_pct": {
+     "1": 57.28,
+     "X": 24.16,
+     "2": 18.56
+    },
+    "quota_equa": {
+     "1": 1.746,
+     "X": 4.139,
+     "2": 5.388
+    },
+    "margine_pct": 3.93,
+    "confronto": {}
+   }
+  },
+  "d62405187df08a62c8248b1e99618f92": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Bournemouth",
+   "trasferta": "Viktoria Plzeň",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 1.31,
+     "X": 5.91,
+     "2": 9.67
+    },
+    "p_fair_pct": {
+     "1": 74.77,
+     "X": 15.87,
+     "2": 9.36
+    },
+    "quota_equa": {
+     "1": 1.337,
+     "X": 6.301,
+     "2": 10.681
+    },
+    "margine_pct": 3.6,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.32,
+       "X": 5.4,
+       "2": 8.6
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  },
+  "e0d66b08ece6e41c8f1ee2690db3947f": {
+   "competizione": "Conference League",
+   "sport_key": "soccer_uefa_europa_conference_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "FC Thun",
+   "trasferta": "Gent",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:52Z",
+    "quote": {
+     "1": 3.18,
+     "X": 3.92,
+     "2": 2.14
+    },
+    "p_fair_pct": {
+     "1": 30.25,
+     "X": 24.36,
+     "2": 45.39
+    },
+    "quota_equa": {
+     "1": 3.306,
+     "X": 4.104,
+     "2": 2.203
+    },
+    "margine_pct": 3.69,
+    "confronto": {}
+   }
+  },
+  "e0e928315b7daa85f25d40219a120598": {
+   "competizione": "Europa League",
+   "sport_key": "soccer_uefa_europa_league",
+   "inizio_utc": "2026-12-10T20:00:00Z",
+   "inizio_roma": "2026-12-10 21:00",
+   "casa": "Real Sociedad",
+   "trasferta": "Torreense",
+   "mattino": {
+    "preso_utc": "2026-12-10T15:59:51Z",
+    "preso_roma": "2026-12-10 16:59",
+    "minuti_al_via": 240,
+    "pinnacle_last_update": "2026-12-10T15:59:49Z",
+    "quote": {
+     "1": 1.16,
+     "X": 8.61,
+     "2": 16.83
+    },
+    "p_fair_pct": {
+     "1": 84.48,
+     "X": 10.55,
+     "2": 4.97
+    },
+    "quota_equa": {
+     "1": 1.184,
+     "X": 9.476,
+     "2": 20.119
+    },
+    "margine_pct": 3.76,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.16,
+       "X": 7.6,
+       "2": 15.0
+      },
+      "last_update": "2026-12-10T15:59:48Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-10T15:59:51Z"
+}
