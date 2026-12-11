@@ -1,0 +1,169 @@
+{
+ "data": "2026-12-11",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "dd58d91fd38ea068041fc37be366c5eb": {
+   "competizione": "Bundesliga",
+   "sport_key": "soccer_germany_bundesliga",
+   "inizio_utc": "2026-12-11T19:30:00Z",
+   "inizio_roma": "2026-12-11 20:30",
+   "casa": "Hamburger SV",
+   "trasferta": "FC Schalke 04",
+   "mattino": {
+    "preso_utc": "2026-12-11T08:00:15Z",
+    "preso_roma": "2026-12-11 09:00",
+    "minuti_al_via": 690,
+    "pinnacle_last_update": "2026-12-11T08:00:09Z",
+    "quote": {
+     "1": 2.27,
+     "X": 3.64,
+     "2": 3.16
+    },
+    "p_fair_pct": {
+     "1": 42.92,
+     "X": 26.47,
+     "2": 30.61
+    },
+    "quota_equa": {
+     "1": 2.33,
+     "X": 3.778,
+     "2": 3.267
+    },
+    "margine_pct": 3.17,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.29,
+       "X": 3.4,
+       "2": 3.05
+      },
+      "last_update": "2026-12-11T07:59:46Z"
+     }
+    }
+   }
+  },
+  "04006bf5491b1c28063fcc8f2dfeda90": {
+   "competizione": "Ligue 1",
+   "sport_key": "soccer_france_ligue_one",
+   "inizio_utc": "2026-12-11T19:45:00Z",
+   "inizio_roma": "2026-12-11 20:45",
+   "casa": "Auxerre",
+   "trasferta": "Toulouse",
+   "mattino": {
+    "preso_utc": "2026-12-11T08:00:15Z",
+    "preso_roma": "2026-12-11 09:00",
+    "minuti_al_via": 705,
+    "pinnacle_last_update": "2026-12-11T08:00:11Z",
+    "quote": {
+     "1": 4.14,
+     "X": 3.83,
+     "2": 1.88
+    },
+    "p_fair_pct": {
+     "1": 23.09,
+     "X": 25.03,
+     "2": 51.88
+    },
+    "quota_equa": {
+     "1": 4.331,
+     "X": 3.995,
+     "2": 1.928
+    },
+    "margine_pct": 3.46,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 4.0,
+       "X": 3.6,
+       "2": 1.88
+      },
+      "last_update": "2026-12-11T07:59:31Z"
+     }
+    }
+   }
+  },
+  "1b63a3566be0565c98f62582f98a34e3": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2026-12-11T19:45:00Z",
+   "inizio_roma": "2026-12-11 20:45",
+   "casa": "Udinese",
+   "trasferta": "Frosinone",
+   "mattino": {
+    "preso_utc": "2026-12-11T08:00:15Z",
+    "preso_roma": "2026-12-11 09:00",
+    "minuti_al_via": 705,
+    "pinnacle_last_update": "2026-12-11T08:00:03Z",
+    "quote": {
+     "1": 3.09,
+     "X": 3.78,
+     "2": 2.26
+    },
+    "p_fair_pct": {
+     "1": 31.36,
+     "X": 25.49,
+     "2": 43.15
+    },
+    "quota_equa": {
+     "1": 3.189,
+     "X": 3.923,
+     "2": 2.317
+    },
+    "margine_pct": 3.07,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.95,
+       "X": 3.55,
+       "2": 2.27
+      },
+      "last_update": "2026-12-11T07:59:17Z"
+     }
+    }
+   }
+  },
+  "47bfe91f9fbf172b58a05ba2416f2f32": {
+   "competizione": "La Liga",
+   "sport_key": "soccer_spain_la_liga",
+   "inizio_utc": "2026-12-11T20:00:00Z",
+   "inizio_roma": "2026-12-11 21:00",
+   "casa": "Elche CF",
+   "trasferta": "Sevilla",
+   "mattino": {
+    "preso_utc": "2026-12-11T08:00:15Z",
+    "preso_roma": "2026-12-11 09:00",
+    "minuti_al_via": 720,
+    "pinnacle_last_update": "2026-12-11T08:00:11Z",
+    "quote": {
+     "1": 4.03,
+     "X": 3.64,
+     "2": 1.96
+    },
+    "p_fair_pct": {
+     "1": 23.79,
+     "X": 26.43,
+     "2": 49.78
+    },
+    "quota_equa": {
+     "1": 4.203,
+     "X": 3.784,
+     "2": 2.009
+    },
+    "margine_pct": 3.31,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 3.9,
+       "X": 3.4,
+       "2": 1.96
+      },
+      "last_update": "2026-12-11T07:59:25Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-11T08:00:15Z"
+}
