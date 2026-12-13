@@ -563,7 +563,207 @@
      }
     }
    }
+  },
+  "142ab5c4e101ef1b5f5213d6d686ef2e": {
+   "competizione": "Bundesliga",
+   "sport_key": "soccer_germany_bundesliga",
+   "inizio_utc": "2026-12-13T18:30:00Z",
+   "inizio_roma": "2026-12-13 19:30",
+   "casa": "Werder Bremen",
+   "trasferta": "Bayer Leverkusen",
+   "mattino": {
+    "preso_utc": "2026-12-13T06:21:30Z",
+    "preso_roma": "2026-12-13 07:21",
+    "minuti_al_via": 728,
+    "pinnacle_last_update": "2026-12-13T06:21:20Z",
+    "quote": {
+     "1": 3.77,
+     "X": 4.24,
+     "2": 1.88
+    },
+    "p_fair_pct": {
+     "1": 25.49,
+     "X": 22.57,
+     "2": 51.94
+    },
+    "quota_equa": {
+     "1": 3.923,
+     "X": 4.43,
+     "2": 1.925
+    },
+    "margine_pct": 3.3,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 3.65,
+       "X": 4.0,
+       "2": 1.87
+      },
+      "last_update": "2026-12-13T06:21:08Z"
+     }
+    }
+   }
+  },
+  "547d4be26857a5298eebdcb3e90b2ffa": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-13T19:00:00Z",
+   "inizio_roma": "2026-12-13 20:00",
+   "casa": "Crystal Palace",
+   "trasferta": "Manchester United",
+   "mattino": {
+    "preso_utc": "2026-12-13T06:21:30Z",
+    "preso_roma": "2026-12-13 07:21",
+    "minuti_al_via": 758,
+    "pinnacle_last_update": "2026-12-13T06:21:06Z",
+    "quote": {
+     "1": 3.25,
+     "X": 3.84,
+     "2": 2.16
+    },
+    "p_fair_pct": {
+     "1": 29.76,
+     "X": 25.07,
+     "2": 45.17
+    },
+    "quota_equa": {
+     "1": 3.36,
+     "X": 3.989,
+     "2": 2.214
+    },
+    "margine_pct": 3.11,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 3.15,
+       "X": 3.65,
+       "2": 2.13
+      },
+      "last_update": "2026-12-13T06:20:48Z"
+     }
+    }
+   }
+  },
+  "39dfae8b536841370e74bd5579c9808b": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2026-12-13T19:45:00Z",
+   "inizio_roma": "2026-12-13 20:45",
+   "casa": "Napoli",
+   "trasferta": "AC Milan",
+   "mattino": {
+    "preso_utc": "2026-12-13T06:21:30Z",
+    "preso_roma": "2026-12-13 07:21",
+    "minuti_al_via": 803,
+    "pinnacle_last_update": "2026-12-13T06:21:11Z",
+    "quote": {
+     "1": 2.31,
+     "X": 3.44,
+     "2": 3.25
+    },
+    "p_fair_pct": {
+     "1": 42.18,
+     "X": 28.07,
+     "2": 29.75
+    },
+    "quota_equa": {
+     "1": 2.371,
+     "X": 3.563,
+     "2": 3.361
+    },
+    "margine_pct": 3.13,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.31,
+       "X": 3.3,
+       "2": 3.1
+      },
+      "last_update": "2026-12-13T06:20:44Z"
+     }
+    }
+   }
+  },
+  "db66ca98c55cc867b1bec7b9522dd070": {
+   "competizione": "Ligue 1",
+   "sport_key": "soccer_france_ligue_one",
+   "inizio_utc": "2026-12-13T19:45:00Z",
+   "inizio_roma": "2026-12-13 20:45",
+   "casa": "Lyon",
+   "trasferta": "Marseille",
+   "mattino": {
+    "preso_utc": "2026-12-13T06:21:30Z",
+    "preso_roma": "2026-12-13 07:21",
+    "minuti_al_via": 803,
+    "pinnacle_last_update": "2026-12-13T06:21:22Z",
+    "quote": {
+     "1": 2.22,
+     "X": 3.49,
+     "2": 3.41
+    },
+    "p_fair_pct": {
+     "1": 43.96,
+     "X": 27.69,
+     "2": 28.36
+    },
+    "quota_equa": {
+     "1": 2.275,
+     "X": 3.612,
+     "2": 3.527
+    },
+    "margine_pct": 3.02,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.2,
+       "X": 3.45,
+       "2": 3.15
+      },
+      "last_update": "2026-12-13T06:20:55Z"
+     }
+    }
+   }
+  },
+  "b0e098cb07f4916a905fbc0863b15492": {
+   "competizione": "La Liga",
+   "sport_key": "soccer_spain_la_liga",
+   "inizio_utc": "2026-12-13T20:00:00Z",
+   "inizio_roma": "2026-12-13 21:00",
+   "casa": "Real Madrid",
+   "trasferta": "CA Osasuna",
+   "mattino": {
+    "preso_utc": "2026-12-13T06:21:30Z",
+    "preso_roma": "2026-12-13 07:21",
+    "minuti_al_via": 818,
+    "pinnacle_last_update": "2026-12-13T06:21:35Z",
+    "quote": {
+     "1": 1.12,
+     "X": 10.99,
+     "2": 19.86
+    },
+    "p_fair_pct": {
+     "1": 87.69,
+     "X": 8.15,
+     "2": 4.16
+    },
+    "quota_equa": {
+     "1": 1.14,
+     "X": 12.263,
+     "2": 24.042
+    },
+    "margine_pct": 3.42,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.12,
+       "X": 8.6,
+       "2": 18.0
+      },
+      "last_update": "2026-12-13T06:21:23Z"
+     }
+    }
+   }
   }
  },
- "aggiornato_utc": "2026-12-12T15:48:05Z"
+ "aggiornato_utc": "2026-12-13T06:21:30Z"
 }
