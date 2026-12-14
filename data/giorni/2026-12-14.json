@@ -1,0 +1,169 @@
+{
+ "data": "2026-12-14",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "782e788027c3b83404872cc28710d661": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2026-12-14T17:30:00Z",
+   "inizio_roma": "2026-12-14 18:30",
+   "casa": "Atalanta BC",
+   "trasferta": "Genoa",
+   "mattino": {
+    "preso_utc": "2026-12-14T09:56:39Z",
+    "preso_roma": "2026-12-14 10:56",
+    "minuti_al_via": 453,
+    "pinnacle_last_update": "2026-12-14T09:56:34Z",
+    "quote": {
+     "1": 1.84,
+     "X": 4.01,
+     "2": 4.21
+    },
+    "p_fair_pct": {
+     "1": 53.19,
+     "X": 24.0,
+     "2": 22.82
+    },
+    "quota_equa": {
+     "1": 1.88,
+     "X": 4.168,
+     "2": 4.382
+    },
+    "margine_pct": 3.04,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.83,
+       "X": 3.8,
+       "2": 4.0
+      },
+      "last_update": "2026-12-14T09:56:24Z"
+     }
+    }
+   }
+  },
+  "69e8360e54f526b39c6a48eb5082592d": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2026-12-14T19:45:00Z",
+   "inizio_roma": "2026-12-14 20:45",
+   "casa": "Juventus",
+   "trasferta": "Monza",
+   "mattino": {
+    "preso_utc": "2026-12-14T09:56:39Z",
+    "preso_roma": "2026-12-14 10:56",
+    "minuti_al_via": 588,
+    "pinnacle_last_update": "2026-12-14T09:56:34Z",
+    "quote": {
+     "1": 1.4,
+     "X": 5.09,
+     "2": 8.3
+    },
+    "p_fair_pct": {
+     "1": 70.1,
+     "X": 18.71,
+     "2": 11.18
+    },
+    "quota_equa": {
+     "1": 1.426,
+     "X": 5.343,
+     "2": 8.942
+    },
+    "margine_pct": 3.12,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.37,
+       "X": 5.0,
+       "2": 7.8
+      },
+      "last_update": "2026-12-14T09:56:24Z"
+     }
+    }
+   }
+  },
+  "1d1a2c119065ac2e071edcbb245bed65": {
+   "competizione": "La Liga",
+   "sport_key": "soccer_spain_la_liga",
+   "inizio_utc": "2026-12-14T20:00:00Z",
+   "inizio_roma": "2026-12-14 21:00",
+   "casa": "Espanyol",
+   "trasferta": "Celta Vigo",
+   "mattino": {
+    "preso_utc": "2026-12-14T09:56:39Z",
+    "preso_roma": "2026-12-14 10:56",
+    "minuti_al_via": 603,
+    "pinnacle_last_update": "2026-12-14T09:56:35Z",
+    "quote": {
+     "1": 2.67,
+     "X": 3.17,
+     "2": 2.99
+    },
+    "p_fair_pct": {
+     "1": 36.62,
+     "X": 30.75,
+     "2": 32.63
+    },
+    "quota_equa": {
+     "1": 2.731,
+     "X": 3.252,
+     "2": 3.064
+    },
+    "margine_pct": 2.44,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.65,
+       "X": 3.05,
+       "2": 2.85
+      },
+      "last_update": "2026-12-14T09:56:24Z"
+     }
+    }
+   }
+  },
+  "3687b7421ae896a7d4f204ac3a424207": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-14T20:00:00Z",
+   "inizio_roma": "2026-12-14 21:00",
+   "casa": "Hull City",
+   "trasferta": "Tottenham Hotspur",
+   "mattino": {
+    "preso_utc": "2026-12-14T09:56:39Z",
+    "preso_roma": "2026-12-14 10:56",
+    "minuti_al_via": 603,
+    "pinnacle_last_update": "2026-12-14T09:56:30Z",
+    "quote": {
+     "1": 4.85,
+     "X": 3.71,
+     "2": 1.8
+    },
+    "p_fair_pct": {
+     "1": 19.68,
+     "X": 25.97,
+     "2": 54.35
+    },
+    "quota_equa": {
+     "1": 5.081,
+     "X": 3.851,
+     "2": 1.84
+    },
+    "margine_pct": 3.13,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 4.4,
+       "X": 3.6,
+       "2": 1.79
+      },
+      "last_update": "2026-12-14T09:55:42Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-14T09:56:39Z"
+}
