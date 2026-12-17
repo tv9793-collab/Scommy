@@ -1,10 +1,10 @@
 {
- "crediti_letti_utc": "2026-12-17T08:54:17Z",
- "crediti_residui": 451,
- "crediti_usati_mese": 49,
+ "crediti_letti_utc": "2026-12-17T20:00:06Z",
+ "crediti_residui": 450,
+ "crediti_usati_mese": 50,
  "mattino_fatto": "2026-12-17",
  "ultime_note": [
-  "2026-12-17T08:54:17Z mattino soccer_uefa_europa_conference_league: 17 eventi"
+  "2026-12-17T20:00:06Z chiusura soccer_uefa_europa_conference_league: 17 eventi"
  ],
- "ultimo_run_utc": "2026-12-17T15:00:00Z"
+ "ultimo_run_utc": "2026-12-17T20:00:00Z"
 }
