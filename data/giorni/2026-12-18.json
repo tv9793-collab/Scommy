@@ -1,0 +1,129 @@
+{
+ "data": "2026-12-18",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "a59c135ff20f24b122d68dc19653f8b5": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2026-12-18T17:30:00Z",
+   "inizio_roma": "2026-12-18 18:30",
+   "casa": "Frosinone",
+   "trasferta": "Lazio",
+   "mattino": {
+    "preso_utc": "2026-12-18T08:52:48Z",
+    "preso_roma": "2026-12-18 09:52",
+    "minuti_al_via": 517,
+    "pinnacle_last_update": "2026-12-18T08:52:50Z",
+    "quote": {
+     "1": 3.26,
+     "X": 4.02,
+     "2": 2.13
+    },
+    "p_fair_pct": {
+     "1": 29.86,
+     "X": 24.1,
+     "2": 46.04
+    },
+    "quota_equa": {
+     "1": 3.349,
+     "X": 4.149,
+     "2": 2.172
+    },
+    "margine_pct": 2.5,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 3.1,
+       "X": 3.8,
+       "2": 2.1
+      },
+      "last_update": "2026-12-18T08:52:08Z"
+     }
+    }
+   }
+  },
+  "026080c40e97796947786400a5843ec9": {
+   "competizione": "Bundesliga",
+   "sport_key": "soccer_germany_bundesliga",
+   "inizio_utc": "2026-12-18T19:30:00Z",
+   "inizio_roma": "2026-12-18 20:30",
+   "casa": "Bayern Munich",
+   "trasferta": "Werder Bremen",
+   "mattino": {
+    "preso_utc": "2026-12-18T08:52:48Z",
+    "preso_roma": "2026-12-18 09:52",
+    "minuti_al_via": 637,
+    "pinnacle_last_update": "2026-12-18T08:52:12Z",
+    "quote": {
+     "1": 1.35,
+     "X": 6.23,
+     "2": 7.85
+    },
+    "p_fair_pct": {
+     "1": 72.84,
+     "X": 15.22,
+     "2": 11.94
+    },
+    "quota_equa": {
+     "1": 1.373,
+     "X": 6.569,
+     "2": 8.377
+    },
+    "margine_pct": 2.86,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.34,
+       "X": 5.8,
+       "2": 7.2
+      },
+      "last_update": "2026-12-18T08:52:13Z"
+     }
+    }
+   }
+  },
+  "2d1953b6e59e78fc4fa48b33501f0ed4": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2026-12-18T19:45:00Z",
+   "inizio_roma": "2026-12-18 20:45",
+   "casa": "Lecce",
+   "trasferta": "Inter Milan",
+   "mattino": {
+    "preso_utc": "2026-12-18T08:52:48Z",
+    "preso_roma": "2026-12-18 09:52",
+    "minuti_al_via": 652,
+    "pinnacle_last_update": "2026-12-18T08:52:50Z",
+    "quote": {
+     "1": 9.96,
+     "X": 6.16,
+     "2": 1.31
+    },
+    "p_fair_pct": {
+     "1": 9.33,
+     "X": 15.48,
+     "2": 75.19
+    },
+    "quota_equa": {
+     "1": 10.719,
+     "X": 6.462,
+     "2": 1.33
+    },
+    "margine_pct": 2.61,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 9.0,
+       "X": 5.8,
+       "2": 1.29
+      },
+      "last_update": "2026-12-18T08:52:08Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-18T08:52:48Z"
+}
