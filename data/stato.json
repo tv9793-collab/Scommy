@@ -1,13 +1,11 @@
 {
- "crediti_letti_utc": "2026-12-19T08:37:49Z",
- "crediti_residui": 444,
- "crediti_usati_mese": 56,
+ "crediti_letti_utc": "2026-12-19T14:40:56Z",
+ "crediti_residui": 442,
+ "crediti_usati_mese": 58,
  "mattino_fatto": "2026-12-19",
  "ultime_note": [
-  "2026-12-19T08:37:49Z mattino soccer_epl: 5 eventi",
-  "2026-12-19T08:37:49Z mattino soccer_germany_bundesliga: 5 eventi",
-  "2026-12-19T08:37:49Z mattino soccer_italy_serie_a: 3 eventi",
-  "2026-12-19T08:37:49Z mattino soccer_spain_la_liga: 4 eventi"
+  "2026-12-19T14:40:56Z chiusura soccer_epl: 3 eventi",
+  "2026-12-19T14:40:56Z chiusura soccer_spain_la_liga: 1 eventi"
  ],
- "ultimo_run_utc": "2026-12-19T08:00:00Z"
+ "ultimo_run_utc": "2026-12-19T14:00:00Z"
 }
