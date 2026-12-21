@@ -42,6 +42,38 @@
       "last_update": "2026-12-21T09:42:15Z"
      }
     }
+   },
+   "chiusura": {
+    "preso_utc": "2026-12-21T19:29:06Z",
+    "preso_roma": "2026-12-21 20:29",
+    "minuti_al_via": 31,
+    "pinnacle_last_update": "2026-12-21T19:29:03Z",
+    "quote": {
+     "1": 1.84,
+     "X": 3.93,
+     "2": 4.35
+    },
+    "p_fair_pct": {
+     "1": 53.28,
+     "X": 24.58,
+     "2": 22.14
+    },
+    "quota_equa": {
+     "1": 1.877,
+     "X": 4.069,
+     "2": 4.517
+    },
+    "margine_pct": 2.78,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.83,
+       "X": 3.85,
+       "2": 3.95
+      },
+      "last_update": "2026-12-21T19:28:39Z"
+     }
+    }
    }
   },
   "99bda48fd8bed04e7157ac15a1b50a9a": {
@@ -82,8 +114,40 @@
       "last_update": "2026-12-21T09:42:01Z"
      }
     }
+   },
+   "chiusura": {
+    "preso_utc": "2026-12-21T19:29:06Z",
+    "preso_roma": "2026-12-21 20:29",
+    "minuti_al_via": 31,
+    "pinnacle_last_update": "2026-12-21T19:28:58Z",
+    "quote": {
+     "1": 2.07,
+     "X": 3.76,
+     "2": 3.63
+    },
+    "p_fair_pct": {
+     "1": 47.41,
+     "X": 25.82,
+     "2": 26.77
+    },
+    "quota_equa": {
+     "1": 2.109,
+     "X": 3.872,
+     "2": 3.735
+    },
+    "margine_pct": 2.45,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.04,
+       "X": 3.65,
+       "2": 3.4
+      },
+      "last_update": "2026-12-21T19:28:45Z"
+     }
+    }
    }
   }
  },
- "aggiornato_utc": "2026-12-21T09:43:01Z"
+ "aggiornato_utc": "2026-12-21T19:29:06Z"
 }
