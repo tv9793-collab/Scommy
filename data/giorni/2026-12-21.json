@@ -1,0 +1,89 @@
+{
+ "data": "2026-12-21",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "757d17128db67ba3b3eb351149229ff8": {
+   "competizione": "La Liga",
+   "sport_key": "soccer_spain_la_liga",
+   "inizio_utc": "2026-12-21T20:00:00Z",
+   "inizio_roma": "2026-12-21 21:00",
+   "casa": "Athletic Bilbao",
+   "trasferta": "Real Betis",
+   "mattino": {
+    "preso_utc": "2026-12-21T09:43:01Z",
+    "preso_roma": "2026-12-21 10:43",
+    "minuti_al_via": 617,
+    "pinnacle_last_update": "2026-12-21T09:42:59Z",
+    "quote": {
+     "1": 1.93,
+     "X": 3.93,
+     "2": 3.87
+    },
+    "p_fair_pct": {
+     "1": 50.65,
+     "X": 24.48,
+     "2": 24.87
+    },
+    "quota_equa": {
+     "1": 1.974,
+     "X": 4.085,
+     "2": 4.021
+    },
+    "margine_pct": 3.1,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.9,
+       "X": 3.8,
+       "2": 3.7
+      },
+      "last_update": "2026-12-21T09:42:15Z"
+     }
+    }
+   }
+  },
+  "99bda48fd8bed04e7157ac15a1b50a9a": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-21T20:00:00Z",
+   "inizio_roma": "2026-12-21 21:00",
+   "casa": "Chelsea",
+   "trasferta": "Aston Villa",
+   "mattino": {
+    "preso_utc": "2026-12-21T09:43:01Z",
+    "preso_roma": "2026-12-21 10:43",
+    "minuti_al_via": 617,
+    "pinnacle_last_update": "2026-12-21T09:42:51Z",
+    "quote": {
+     "1": 2.02,
+     "X": 3.81,
+     "2": 3.64
+    },
+    "p_fair_pct": {
+     "1": 48.31,
+     "X": 25.24,
+     "2": 26.45
+    },
+    "quota_equa": {
+     "1": 2.07,
+     "X": 3.962,
+     "2": 3.78
+    },
+    "margine_pct": 3.22,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.04,
+       "X": 3.6,
+       "2": 3.45
+      },
+      "last_update": "2026-12-21T09:42:01Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-21T09:43:01Z"
+}
