@@ -1,0 +1,289 @@
+{
+ "data": "2026-12-26",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-26T12:30:00Z",
+   "inizio_roma": "2026-12-26 13:30",
+   "casa": "Aston Villa",
+   "trasferta": "Leeds United",
+   "mattino": {
+    "preso_utc": "2026-12-26T06:42:32Z",
+    "preso_roma": "2026-12-26 07:42",
+    "minuti_al_via": 347,
+    "pinnacle_last_update": "2026-12-26T06:42:29Z",
+    "quote": {
+     "1": 2.17,
+     "X": 3.5,
+     "2": 3.51
+    },
+    "p_fair_pct": {
+     "1": 44.94,
+     "X": 27.57,
+     "2": 27.49
+    },
+    "quota_equa": {
+     "1": 2.225,
+     "X": 3.627,
+     "2": 3.638
+    },
+    "margine_pct": 3.14,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.14,
+       "X": 3.45,
+       "2": 3.3
+      },
+      "last_update": "2026-12-26T06:42:28Z"
+     }
+    }
+   }
+  },
+  "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-26T15:00:00Z",
+   "inizio_roma": "2026-12-26 16:00",
+   "casa": "Tottenham Hotspur",
+   "trasferta": "Bournemouth",
+   "mattino": {
+    "preso_utc": "2026-12-26T06:42:32Z",
+    "preso_roma": "2026-12-26 07:42",
+    "minuti_al_via": 497,
+    "pinnacle_last_update": "2026-12-26T06:42:29Z",
+    "quote": {
+     "1": 2.28,
+     "X": 3.51,
+     "2": 3.25
+    },
+    "p_fair_pct": {
+     "1": 42.75,
+     "X": 27.5,
+     "2": 29.76
+    },
+    "quota_equa": {
+     "1": 2.339,
+     "X": 3.637,
+     "2": 3.361
+    },
+    "margine_pct": 3.12,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.24,
+       "X": 3.45,
+       "2": 3.05
+      },
+      "last_update": "2026-12-26T06:42:28Z"
+     }
+    }
+   }
+  },
+  "7064340b123ba9c9621fc6e531258efa": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-26T15:00:00Z",
+   "inizio_roma": "2026-12-26 16:00",
+   "casa": "Everton",
+   "trasferta": "Sunderland",
+   "mattino": {
+    "preso_utc": "2026-12-26T06:42:32Z",
+    "preso_roma": "2026-12-26 07:42",
+    "minuti_al_via": 497,
+    "pinnacle_last_update": "2026-12-26T06:42:29Z",
+    "quote": {
+     "1": 1.97,
+     "X": 3.38,
+     "2": 4.39
+    },
+    "p_fair_pct": {
+     "1": 49.59,
+     "X": 28.58,
+     "2": 21.83
+    },
+    "quota_equa": {
+     "1": 2.016,
+     "X": 3.499,
+     "2": 4.581
+    },
+    "margine_pct": 3.13,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.96,
+       "X": 3.25,
+       "2": 4.2
+      },
+      "last_update": "2026-12-26T06:42:28Z"
+     }
+    }
+   }
+  },
+  "a9308d139486c3c9767c76add61aada4": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-26T15:00:00Z",
+   "inizio_roma": "2026-12-26 16:00",
+   "casa": "Ipswich Town",
+   "trasferta": "Brentford",
+   "mattino": {
+    "preso_utc": "2026-12-26T06:42:32Z",
+    "preso_roma": "2026-12-26 07:42",
+    "minuti_al_via": 497,
+    "pinnacle_last_update": "2026-12-26T06:42:29Z",
+    "quote": {
+     "1": 4.68,
+     "X": 4.21,
+     "2": 1.72
+    },
+    "p_fair_pct": {
+     "1": 20.39,
+     "X": 22.75,
+     "2": 56.86
+    },
+    "quota_equa": {
+     "1": 4.905,
+     "X": 4.395,
+     "2": 1.759
+    },
+    "margine_pct": 3.26,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 4.5,
+       "X": 3.95,
+       "2": 1.71
+      },
+      "last_update": "2026-12-26T06:42:28Z"
+     }
+    }
+   }
+  },
+  "e2a2fa09d2bd02cdc67c863c701b4d39": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-26T15:00:00Z",
+   "inizio_roma": "2026-12-26 16:00",
+   "casa": "Fulham",
+   "trasferta": "Brighton and Hove Albion",
+   "mattino": {
+    "preso_utc": "2026-12-26T06:42:32Z",
+    "preso_roma": "2026-12-26 07:42",
+    "minuti_al_via": 497,
+    "pinnacle_last_update": "2026-12-26T06:42:29Z",
+    "quote": {
+     "1": 4.48,
+     "X": 3.79,
+     "2": 1.83
+    },
+    "p_fair_pct": {
+     "1": 21.31,
+     "X": 25.33,
+     "2": 53.36
+    },
+    "quota_equa": {
+     "1": 4.694,
+     "X": 3.947,
+     "2": 1.874
+    },
+    "margine_pct": 3.35,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 4.3,
+       "X": 3.55,
+       "2": 1.82
+      },
+      "last_update": "2026-12-26T06:42:28Z"
+     }
+    }
+   }
+  },
+  "680ffa7384c1137e4ff2049506e55af2": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-26T17:30:00Z",
+   "inizio_roma": "2026-12-26 18:30",
+   "casa": "Hull City",
+   "trasferta": "Liverpool",
+   "mattino": {
+    "preso_utc": "2026-12-26T06:42:32Z",
+    "preso_roma": "2026-12-26 07:42",
+    "minuti_al_via": 647,
+    "pinnacle_last_update": "2026-12-26T06:42:29Z",
+    "quote": {
+     "1": 5.79,
+     "X": 4.87,
+     "2": 1.52
+    },
+    "p_fair_pct": {
+     "1": 16.23,
+     "X": 19.46,
+     "2": 64.32
+    },
+    "quota_equa": {
+     "1": 6.163,
+     "X": 5.139,
+     "2": 1.555
+    },
+    "margine_pct": 3.59,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 5.2,
+       "X": 4.8,
+       "2": 1.52
+      },
+      "last_update": "2026-12-26T06:42:28Z"
+     }
+    }
+   }
+  },
+  "ea74062cacb8d0c5b9267b578f2c63db": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-26T20:00:00Z",
+   "inizio_roma": "2026-12-26 21:00",
+   "casa": "Newcastle United",
+   "trasferta": "Manchester City",
+   "mattino": {
+    "preso_utc": "2026-12-26T06:42:32Z",
+    "preso_roma": "2026-12-26 07:42",
+    "minuti_al_via": 797,
+    "pinnacle_last_update": "2026-12-26T06:42:29Z",
+    "quote": {
+     "1": 3.69,
+     "X": 4.0,
+     "2": 1.96
+    },
+    "p_fair_pct": {
+     "1": 26.12,
+     "X": 24.03,
+     "2": 49.85
+    },
+    "quota_equa": {
+     "1": 3.829,
+     "X": 4.161,
+     "2": 2.006
+    },
+    "margine_pct": 3.12,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 3.6,
+       "X": 3.7,
+       "2": 1.95
+      },
+      "last_update": "2026-12-26T06:42:28Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-26T06:42:32Z"
+}
