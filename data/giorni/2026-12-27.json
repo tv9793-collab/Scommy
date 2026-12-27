@@ -1,0 +1,129 @@
+{
+ "data": "2026-12-27",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "35e5fdddd98872b3c4efe4a58ce46563": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-27T14:00:00Z",
+   "inizio_roma": "2026-12-27 15:00",
+   "casa": "Coventry City",
+   "trasferta": "Chelsea",
+   "mattino": {
+    "preso_utc": "2026-12-27T07:50:27Z",
+    "preso_roma": "2026-12-27 08:50",
+    "minuti_al_via": 370,
+    "pinnacle_last_update": "2026-12-27T07:50:17Z",
+    "quote": {
+     "1": 5.23,
+     "X": 4.24,
+     "2": 1.65
+    },
+    "p_fair_pct": {
+     "1": 18.14,
+     "X": 22.57,
+     "2": 59.29
+    },
+    "quota_equa": {
+     "1": 5.512,
+     "X": 4.431,
+     "2": 1.687
+    },
+    "margine_pct": 3.31,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 5.0,
+       "X": 3.95,
+       "2": 1.65
+      },
+      "last_update": "2026-12-27T07:49:35Z"
+     }
+    }
+   }
+  },
+  "5b74cd66d034e40568553b0e702b69f1": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-27T16:30:00Z",
+   "inizio_roma": "2026-12-27 17:30",
+   "casa": "Manchester United",
+   "trasferta": "Nottingham Forest",
+   "mattino": {
+    "preso_utc": "2026-12-27T07:50:27Z",
+    "preso_roma": "2026-12-27 08:50",
+    "minuti_al_via": 520,
+    "pinnacle_last_update": "2026-12-27T07:50:17Z",
+    "quote": {
+     "1": 2.09,
+     "X": 3.71,
+     "2": 3.53
+    },
+    "p_fair_pct": {
+     "1": 46.7,
+     "X": 25.97,
+     "2": 27.33
+    },
+    "quota_equa": {
+     "1": 2.141,
+     "X": 3.851,
+     "2": 3.659
+    },
+    "margine_pct": 3.13,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 2.01,
+       "X": 3.75,
+       "2": 3.4
+      },
+      "last_update": "2026-12-27T07:49:35Z"
+     }
+    }
+   }
+  },
+  "66cb0f1b125af7ca4659af3183762b24": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-27T19:00:00Z",
+   "inizio_roma": "2026-12-27 20:00",
+   "casa": "Crystal Palace",
+   "trasferta": "Arsenal",
+   "mattino": {
+    "preso_utc": "2026-12-27T07:50:27Z",
+    "preso_roma": "2026-12-27 08:50",
+    "minuti_al_via": 670,
+    "pinnacle_last_update": "2026-12-27T07:50:17Z",
+    "quote": {
+     "1": 8.25,
+     "X": 4.97,
+     "2": 1.4
+    },
+    "p_fair_pct": {
+     "1": 11.11,
+     "X": 19.02,
+     "2": 69.87
+    },
+    "quota_equa": {
+     "1": 9.004,
+     "X": 5.257,
+     "2": 1.431
+    },
+    "margine_pct": 3.67,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 7.0,
+       "X": 4.8,
+       "2": 1.41
+      },
+      "last_update": "2026-12-27T07:49:35Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-27T07:50:27Z"
+}
