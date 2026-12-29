@@ -1,0 +1,129 @@
+{
+ "data": "2026-12-29",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "11f8dde7b5944d106be79aee8c88f4db": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-29T19:30:00Z",
+   "inizio_roma": "2026-12-29 20:30",
+   "casa": "Hull City",
+   "trasferta": "Leeds United",
+   "mattino": {
+    "preso_utc": "2026-12-29T12:53:02Z",
+    "preso_roma": "2026-12-29 13:53",
+    "minuti_al_via": 397,
+    "pinnacle_last_update": "2026-12-29T12:52:43Z",
+    "quote": {
+     "1": 4.86,
+     "X": 3.61,
+     "2": 1.84
+    },
+    "p_fair_pct": {
+     "1": 19.79,
+     "X": 26.87,
+     "2": 53.34
+    },
+    "quota_equa": {
+     "1": 5.053,
+     "X": 3.722,
+     "2": 1.875
+    },
+    "margine_pct": 2.62,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 4.5,
+       "X": 3.45,
+       "2": 1.82
+      },
+      "last_update": "2026-12-29T12:52:15Z"
+     }
+    }
+   }
+  },
+  "7b8e9fbe2e01f6d226912da50200056b": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-29T19:30:00Z",
+   "inizio_roma": "2026-12-29 20:30",
+   "casa": "Tottenham Hotspur",
+   "trasferta": "Brighton and Hove Albion",
+   "mattino": {
+    "preso_utc": "2026-12-29T12:53:02Z",
+    "preso_roma": "2026-12-29 13:53",
+    "minuti_al_via": 397,
+    "pinnacle_last_update": "2026-12-29T12:52:44Z",
+    "quote": {
+     "1": 3.23,
+     "X": 3.48,
+     "2": 2.34
+    },
+    "p_fair_pct": {
+     "1": 30.17,
+     "X": 27.96,
+     "2": 41.87
+    },
+    "quota_equa": {
+     "1": 3.315,
+     "X": 3.577,
+     "2": 2.388
+    },
+    "margine_pct": 2.43,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 3.1,
+       "X": 3.3,
+       "2": 2.29
+      },
+      "last_update": "2026-12-29T12:52:15Z"
+     }
+    }
+   }
+  },
+  "bcbe960e6a5b39536305f784e72be6c9": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2026-12-29T20:15:00Z",
+   "inizio_roma": "2026-12-29 21:15",
+   "casa": "Everton",
+   "trasferta": "Manchester City",
+   "mattino": {
+    "preso_utc": "2026-12-29T12:53:02Z",
+    "preso_roma": "2026-12-29 13:53",
+    "minuti_al_via": 442,
+    "pinnacle_last_update": "2026-12-29T12:52:43Z",
+    "quote": {
+     "1": 5.33,
+     "X": 4.35,
+     "2": 1.63
+    },
+    "p_fair_pct": {
+     "1": 17.85,
+     "X": 22.04,
+     "2": 60.11
+    },
+    "quota_equa": {
+     "1": 5.603,
+     "X": 4.537,
+     "2": 1.664
+    },
+    "margine_pct": 3.1,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 5.2,
+       "X": 4.2,
+       "2": 1.6
+      },
+      "last_update": "2026-12-29T12:52:15Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-29T12:53:02Z"
+}

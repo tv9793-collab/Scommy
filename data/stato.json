@@ -1,10 +1,10 @@
 {
- "crediti_letti_utc": "2026-12-27T07:50:27Z",
- "crediti_residui": 429,
- "crediti_usati_mese": 71,
- "mattino_fatto": "2026-12-28",
+ "crediti_letti_utc": "2026-12-29T12:53:02Z",
+ "crediti_residui": 428,
+ "crediti_usati_mese": 72,
+ "mattino_fatto": "2026-12-29",
  "ultime_note": [
-  "2026-12-27T07:50:27Z mattino soccer_epl: 3 eventi"
+  "2026-12-29T12:53:02Z mattino soccer_epl: 3 eventi"
  ],
- "ultimo_run_utc": "2026-12-29T04:00:00Z"
+ "ultimo_run_utc": "2026-12-29T12:00:00Z"
 }
