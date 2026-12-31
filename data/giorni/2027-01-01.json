@@ -1,0 +1,49 @@
+{
+ "data": "2027-01-01",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "13207f9928ae7f8b9c7649a7cd22d9db": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2027-01-01T20:00:00Z",
+   "inizio_roma": "2027-01-01 21:00",
+   "casa": "Leeds United",
+   "trasferta": "Everton",
+   "manuale": {
+    "preso_utc": "2026-12-31T18:23:25Z",
+    "preso_roma": "2026-12-31 19:23",
+    "minuti_al_via": 1537,
+    "pinnacle_last_update": "2026-12-31T18:23:13Z",
+    "quote": {
+     "1": 1.85,
+     "X": 3.62,
+     "2": 4.66
+    },
+    "p_fair_pct": {
+     "1": 52.86,
+     "X": 26.63,
+     "2": 20.51
+    },
+    "quota_equa": {
+     "1": 1.892,
+     "X": 3.755,
+     "2": 4.875
+    },
+    "margine_pct": 3.14,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.83,
+       "X": 3.4,
+       "2": 4.5
+      },
+      "last_update": "2026-12-31T18:23:16Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2026-12-31T18:23:25Z"
+}
