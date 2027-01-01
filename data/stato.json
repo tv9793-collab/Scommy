@@ -1,10 +1,10 @@
 {
- "crediti_letti_utc": "2026-12-31T18:23:25Z",
- "crediti_residui": 426,
- "crediti_usati_mese": 74,
+ "crediti_letti_utc": "2027-01-01T04:05:39Z",
+ "crediti_residui": 500,
+ "crediti_usati_mese": 0,
  "mattino_fatto": "2026-12-31",
  "ultime_note": [
   "2026-12-31T18:23:25Z manuale soccer_epl: 1 eventi"
  ],
- "ultimo_run_utc": "2026-12-31T23:00:00Z"
+ "ultimo_run_utc": "2027-01-01T04:00:00Z"
 }
