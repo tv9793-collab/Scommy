@@ -55,6 +55,11 @@ Lettura da Claude in chat:
 - Chiusura: partite che iniziano entro 40 minuti e non hanno ancora la
   chiusura. Solo calcio (e basket quando acceso): l'orario dei match di
   tennis dopo il primo su un campo è stimato.
+- Workflow `chiusure.yml` (`bot/chiusure.py`): resta acceso fino a 5 ore e
+  mezza, prende la chiusura 15 minuti prima di ogni via e avvia da solo il
+  giro successivo se restano partite. Senza partite entro 10 ore termina
+  subito. Non serve un avvio esterno. Dopo 2 tentativi senza quota Pinnacle
+  rinuncia a quella partita.
 - Limite di frequenza (HTTP 429 `EXCEEDED_FREQ_LIMIT`): almeno 0.5 s tra
   due chiamate e fino a 3 nuovi tentativi (attese 2, 5, 10 s). I nuovi
   tentativi sono riportati in `ultime_note` di `data/stato.json`.

@@ -1,0 +1,53 @@
+name: Quote di chiusura
+
+# Un giro resta acceso fino a 5 ore e mezza e prende la chiusura 15 minuti
+# prima di ogni via (bot/chiusure.py). Se restano partite avvia il giro
+# successivo; senza partite entro 10 ore termina subito. Lo schedule serve
+# solo a far ripartire la catena, quindi la sua irregolarita' non conta.
+on:
+  schedule:
+    - cron: "13 * * * *"
+  workflow_dispatch:
+    inputs:
+      durata_min:
+        description: "Durata massima del giro in minuti (massimo 330)"
+        default: "330"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: quote-chiusure-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  chiusure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test
+        run: python -m unittest -q
+
+      - name: Aspetta e prendi le chiusure
+        id: giro
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          DURATA: ${{ github.event.inputs.durata_min || '330' }}
+          RAMO: ${{ github.ref_name }}
+        run: |
+          git config user.name "quote-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -u -m bot.chiusure --durata-min "$DURATA" --ramo "$RAMO"
+
+      - name: Avvia il giro successivo
+        if: steps.giro.outputs.continua == 'true' && github.ref_name == 'main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run chiusure.yml --ref main -R "$GITHUB_REPOSITORY"
