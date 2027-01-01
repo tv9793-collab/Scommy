@@ -4,10 +4,10 @@ on:
   schedule:
     # Riserva: GitHub esegue gli schedule in modo irregolare (nella prima
     # settimana circa ogni 7-8 ore invece di ogni 20 minuti). Basta per la
-    # quota del mattino; le chiusure arrivano dall'avvio esterno qui sotto.
+    # quota del mattino; le chiusure arrivano da chiusure.yml.
     - cron: "7,27,47 * * * *"
   workflow_dispatch:
-    # Avvio esterno (cron-job.org, ogni 15 minuti nelle fasce di gioco) e
+    # Avvio esterno (facoltativo, non piu' necessario per le chiusure) e
     # avvio manuale. Il default e' "auto": un avvio senza parametri esegue
     # il ciclo normale (mattino se non ancora fatto + chiusure) e non spende
     # crediti per istantanee manuali.
