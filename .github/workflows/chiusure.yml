@@ -2,7 +2,7 @@ name: Quote di chiusura
 
 # Un giro resta acceso fino a 5 ore e mezza e prende la chiusura 15 minuti
 # prima di ogni via (bot/chiusure.py). Se restano partite avvia il giro
-# successivo; senza partite entro 10 ore termina subito. Lo schedule serve
+# successivo; senza partite entro 16 ore termina subito. Lo schedule serve
 # solo a far ripartire la catena, quindi la sua irregolarita' non conta.
 on:
   schedule:

@@ -23,7 +23,7 @@ from pathlib import Path
 from bot import quote_bot as qb
 
 ANTICIPO_MIN = 15        # minuti prima del via in cui si prende la chiusura
-ORIZZONTE_ORE = 10       # senza partite entro questo limite il giro termina subito
+ORIZZONTE_ORE = 16       # senza partite entro questo limite il giro termina subito
 DURATA_MIN = 330         # durata massima di un giro (limite GitHub: 6 ore per job)
 RILETTURA_MIN = 30       # rilettura del calendario (rinvii, cambi orario)
 TENTATIVI_EVENTO = 2     # poi si rinuncia (es. Pinnacle non quota la partita)

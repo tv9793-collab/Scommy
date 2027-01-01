@@ -28,7 +28,7 @@ class TestPianificazione(unittest.TestCase):
         self.assertEqual(azione(10, ORA), ("prendi", 0.0))  # mai uscire con una partita imminente
 
     def test_scoperte_escludono_coperte_rinunciate_e_tennis(self):
-        eventi = [evento(c * 32, ORA + timedelta(hours=h)) for c, h in (("a", 1), ("b", 2), ("c", 3), ("d", 11))]
+        eventi = [evento(c * 32, ORA + timedelta(hours=h)) for c, h in (("a", 1), ("b", 2), ("c", 3), ("d", 17))]
         tennis = [evento("t" * 32, ORA + timedelta(hours=1), "S", "Z", (1.4, 3.1))]
         client = ClientFinto({"soccer_italy_serie_a": eventi, "tennis_atp_paris_masters": tennis})
         with tempfile.TemporaryDirectory() as d:
