@@ -1,10 +1,10 @@
 {
- "crediti_letti_utc": "2027-01-02T11:15:10Z",
- "crediti_residui": 491,
- "crediti_usati_mese": 9,
+ "crediti_letti_utc": "2027-01-02T12:15:10Z",
+ "crediti_residui": 490,
+ "crediti_usati_mese": 10,
  "mattino_fatto": "2027-01-02",
  "ultime_note": [
-  "2027-01-02T11:15:10Z chiusura soccer_italy_serie_a: 1 eventi"
+  "2027-01-02T12:15:10Z chiusura soccer_epl: 1 eventi"
  ],
- "ultimo_run_utc": "2027-01-02T11:00:00Z"
+ "ultimo_run_utc": "2027-01-02T12:00:00Z"
 }
