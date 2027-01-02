@@ -186,6 +186,38 @@
       "last_update": "2027-01-01T12:39:39Z"
      }
     }
+   },
+   "chiusura": {
+    "preso_utc": "2027-01-02T12:45:08Z",
+    "preso_roma": "2027-01-02 13:45",
+    "minuti_al_via": 15,
+    "pinnacle_last_update": "2027-01-02T12:45:01Z",
+    "quote": {
+     "1": 5.25,
+     "X": 4.1,
+     "2": 1.69
+    },
+    "p_fair_pct": {
+     "1": 18.28,
+     "X": 23.58,
+     "2": 58.14
+    },
+    "quota_equa": {
+     "1": 5.472,
+     "X": 4.24,
+     "2": 1.72
+    },
+    "margine_pct": 2.61,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 4.8,
+       "X": 3.85,
+       "2": 1.69
+      },
+      "last_update": "2027-01-02T12:45:01Z"
+     }
+    }
    }
   },
   "19cd4e77eb4b0ccc0a46af26273d2cc6": {
@@ -909,5 +941,5 @@
    }
   }
  },
- "aggiornato_utc": "2027-01-02T12:15:10Z"
+ "aggiornato_utc": "2027-01-02T12:45:08Z"
 }
