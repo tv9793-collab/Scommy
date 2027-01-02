@@ -1,0 +1,249 @@
+{
+ "data": "2027-01-03",
+ "fonte": "The Odds API v4, bookmaker pinnacle, mercato h2h (1X2 calcio, testa a testa tennis/basket)",
+ "metodo_devig": "shin",
+ "note": "p_fair con devig Shin; chiusura = ultima quota presa entro 40 minuti dal via (approssimazione della chiusura)",
+ "eventi": {
+  "4a44ba4af189b53114dec27d2732e98e": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2027-01-03T11:30:00Z",
+   "inizio_roma": "2027-01-03 12:30",
+   "casa": "Inter Milan",
+   "trasferta": "Sassuolo",
+   "manuale": {
+    "preso_utc": "2027-01-02T12:52:49Z",
+    "preso_roma": "2027-01-02 13:52",
+    "minuti_al_via": 1357,
+    "pinnacle_last_update": "2027-01-02T12:52:42Z",
+    "quote": {
+     "1": 1.24,
+     "X": 7.48,
+     "2": 10.23
+    },
+    "p_fair_pct": {
+     "1": 78.95,
+     "X": 12.3,
+     "2": 8.75
+    },
+    "quota_equa": {
+     "1": 1.267,
+     "X": 8.132,
+     "2": 11.431
+    },
+    "margine_pct": 3.79,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.24,
+       "X": 6.4,
+       "2": 9.8
+      },
+      "last_update": "2027-01-02T12:51:29Z"
+     }
+    }
+   }
+  },
+  "53155e04237a95a51fdf43b877839d10": {
+   "competizione": "La Liga",
+   "sport_key": "soccer_spain_la_liga",
+   "inizio_utc": "2027-01-03T13:00:00Z",
+   "inizio_roma": "2027-01-03 14:00",
+   "casa": "Villarreal",
+   "trasferta": "Sevilla",
+   "manuale": {
+    "preso_utc": "2027-01-02T12:52:49Z",
+    "preso_roma": "2027-01-02 13:52",
+    "minuti_al_via": 1447,
+    "pinnacle_last_update": "2027-01-02T12:52:33Z",
+    "quote": {
+     "1": 1.91,
+     "X": 4.03,
+     "2": 3.84
+    },
+    "p_fair_pct": {
+     "1": 51.14,
+     "X": 23.82,
+     "2": 25.04
+    },
+    "quota_equa": {
+     "1": 1.955,
+     "X": 4.198,
+     "2": 3.994
+    },
+    "margine_pct": 3.21,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.93,
+       "X": 3.75,
+       "2": 3.65
+      },
+      "last_update": "2027-01-02T12:52:54Z"
+     }
+    }
+   }
+  },
+  "16d4202a7f755779fa815ff5d73699b1": {
+   "competizione": "Ligue 1",
+   "sport_key": "soccer_france_ligue_one",
+   "inizio_utc": "2027-01-03T14:00:00Z",
+   "inizio_roma": "2027-01-03 15:00",
+   "casa": "Le Mans FC",
+   "trasferta": "Lyon",
+   "manuale": {
+    "preso_utc": "2027-01-02T12:52:49Z",
+    "preso_roma": "2027-01-02 13:52",
+    "minuti_al_via": 1507,
+    "pinnacle_last_update": "2027-01-02T12:52:29Z",
+    "quote": {
+     "1": 3.86,
+     "X": 3.64,
+     "2": 2.01
+    },
+    "p_fair_pct": {
+     "1": 24.93,
+     "X": 26.48,
+     "2": 48.59
+    },
+    "quota_equa": {
+     "1": 4.011,
+     "X": 3.776,
+     "2": 2.058
+    },
+    "margine_pct": 3.13,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 3.8,
+       "X": 3.4,
+       "2": 2.0
+      },
+      "last_update": "2027-01-02T12:52:16Z"
+     }
+    }
+   }
+  },
+  "59cacc326bd8d731bcd2319bd9a58cd2": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2027-01-03T14:00:00Z",
+   "inizio_roma": "2027-01-03 15:00",
+   "casa": "Udinese",
+   "trasferta": "Atalanta BC",
+   "manuale": {
+    "preso_utc": "2027-01-02T12:52:49Z",
+    "preso_roma": "2027-01-02 13:52",
+    "minuti_al_via": 1507,
+    "pinnacle_last_update": "2027-01-02T12:52:42Z",
+    "quote": {
+     "1": 3.51,
+     "X": 3.71,
+     "2": 2.1
+    },
+    "p_fair_pct": {
+     "1": 27.51,
+     "X": 25.99,
+     "2": 46.5
+    },
+    "quota_equa": {
+     "1": 3.635,
+     "X": 3.848,
+     "2": 2.151
+    },
+    "margine_pct": 3.06,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 3.4,
+       "X": 3.5,
+       "2": 2.09
+      },
+      "last_update": "2027-01-02T12:51:29Z"
+     }
+    }
+   }
+  },
+  "6776264263d5e568f589adf3611aea7b": {
+   "competizione": "Premier League",
+   "sport_key": "soccer_epl",
+   "inizio_utc": "2027-01-03T14:00:00Z",
+   "inizio_roma": "2027-01-03 15:00",
+   "casa": "Chelsea",
+   "trasferta": "Newcastle United",
+   "manuale": {
+    "preso_utc": "2027-01-02T12:52:49Z",
+    "preso_roma": "2027-01-02 13:52",
+    "minuti_al_via": 1507,
+    "pinnacle_last_update": "2027-01-02T12:52:49Z",
+    "quote": {
+     "1": 1.81,
+     "X": 4.05,
+     "2": 4.3
+    },
+    "p_fair_pct": {
+     "1": 54.02,
+     "X": 23.7,
+     "2": 22.28
+    },
+    "quota_equa": {
+     "1": 1.851,
+     "X": 4.219,
+     "2": 4.489
+    },
+    "margine_pct": 3.2,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.79,
+       "X": 3.85,
+       "2": 4.2
+      },
+      "last_update": "2027-01-02T12:52:40Z"
+     }
+    }
+   }
+  },
+  "e38c9cf0c412a729c225fa2b844f4ee4": {
+   "competizione": "Serie A",
+   "sport_key": "soccer_italy_serie_a",
+   "inizio_utc": "2027-01-03T14:00:00Z",
+   "inizio_roma": "2027-01-03 15:00",
+   "casa": "Como",
+   "trasferta": "Lecce",
+   "manuale": {
+    "preso_utc": "2027-01-02T12:52:49Z",
+    "preso_roma": "2027-01-02 13:52",
+    "minuti_al_via": 1507,
+    "pinnacle_last_update": "2027-01-02T12:52:42Z",
+    "quote": {
+     "1": 1.26,
+     "X": 6.59,
+     "2": 10.6
+    },
+    "p_fair_pct": {
+     "1": 77.61,
+     "X": 14.03,
+     "2": 8.36
+    },
+    "quota_equa": {
+     "1": 1.289,
+     "X": 7.127,
+     "2": 11.956
+    },
+    "margine_pct": 3.97,
+    "confronto": {
+     "codere_it": {
+      "quote": {
+       "1": 1.26,
+       "X": 6.0,
+       "2": 10.0
+      },
+      "last_update": "2027-01-02T12:51:29Z"
+     }
+    }
+   }
+  }
+ },
+ "aggiornato_utc": "2027-01-02T12:52:49Z"
+}

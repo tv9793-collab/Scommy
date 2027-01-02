@@ -1,10 +1,13 @@
 {
- "crediti_letti_utc": "2027-01-02T12:45:08Z",
- "crediti_residui": 489,
- "crediti_usati_mese": 11,
+ "crediti_letti_utc": "2027-01-02T12:52:49Z",
+ "crediti_residui": 485,
+ "crediti_usati_mese": 15,
  "mattino_fatto": "2027-01-02",
  "ultime_note": [
-  "2027-01-02T12:45:08Z chiusura soccer_spain_la_liga: 1 eventi"
+  "2027-01-02T12:52:49Z manuale soccer_epl: 7 eventi",
+  "2027-01-02T12:52:49Z manuale soccer_france_ligue_one: 6 eventi",
+  "2027-01-02T12:52:49Z manuale soccer_italy_serie_a: 7 eventi",
+  "2027-01-02T12:52:49Z manuale soccer_spain_la_liga: 5 eventi"
  ],
  "ultimo_run_utc": "2027-01-02T12:00:00Z"
 }
